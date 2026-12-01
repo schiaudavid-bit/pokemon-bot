@@ -721,7 +721,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-dragonite-ex": {
    "name": "Pokemon TCG - Fall Tin Mega Dragonite ex",
    "price": "153.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-darkrai-ex": {
