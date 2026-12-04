@@ -362,333 +362,105 @@
   }
  },
  "LootShop": {
+  "https://lootshop.ro/product-category/pokemon-tcg-cn/": {
+   "name": "Pokemon CN",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://lootshop.ro/product/prismatic-evolutions-super-premium-collection-spc-pokemon-tcg/": {
    "name": "Prismatic Evolutions Super Premium Collection (SPC) Pokemon TCG",
-   "price": "1050 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-figure-collection-pokemon-tcg/": {
-   "name": "30th Celebration Figure Collection Pokemon TCG",
-   "price": "300 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-ditto-premium-collection-pokemon-tcg/": {
-   "name": "30th Celebration Ditto Premium Collection Pokemon TCG",
-   "price": "400 lei",
+   "price": "?",
    "in_stock": false,
    "preorder": false
   },
   "https://lootshop.ro/product/30th-celebration-ultra-premium-collections-day-night-pokemon-tcg/": {
    "name": "30th Celebration Ultra-Premium Collections Day & Night Pokemon TCG",
-   "price": "1700 lei",
+   "price": "?",
    "in_stock": false,
    "preorder": false
   },
   "https://lootshop.ro/product/delta-reign-booster-box-pokemon-tcg/": {
    "name": "Delta Reign Booster Box Pokemon TCG",
-   "price": "1000 lei",
+   "price": "?",
    "in_stock": true,
    "preorder": false
   },
   "https://lootshop.ro/product/delta-reign-elite-trainer-box-etb-pokemon-tcg/": {
    "name": "Delta Reign Elite Trainer Box (ETB) Pokemon TCG",
-   "price": "390 lei",
+   "price": "?",
    "in_stock": true,
    "preorder": false
   },
   "https://lootshop.ro/product/delta-reign-booster-bundle-pokemon-tcg/": {
    "name": "Delta Reign Booster Bundle Pokemon TCG",
-   "price": "210 lei",
+   "price": "?",
    "in_stock": true,
    "preorder": false
   },
   "https://lootshop.ro/product/delta-reign-pachet-booster-pokemon-tcg/": {
    "name": "Delta Reign Pachet Booster Pokemon TCG",
-   "price": "32 lei",
+   "price": "?",
    "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/protectie-acrilic-pentru-booster-bundle-pokemon-tcg/": {
-   "name": "Protecție Acrilic pentru Booster Bundle Pokemon TCG",
-   "price": "110 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/protectie-acrilic-pentru-booster-box-pokemon-tcg/": {
-   "name": "Protecție Acrilic pentru Booster Box Pokemon TCG",
-   "price": "150 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/protectie-acrilic-pentru-etb-plus-pokemon-tcg/": {
-   "name": "Protecție Acrilic pentru ETB PLUS Pokemon TCG",
-   "price": "170 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/set-2-x-30th-celebration-tin-pokemon-tcg/": {
-   "name": "Set 2 x 30th Celebration Tin Pokemon TCG",
-   "price": "400 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-greninja-ex-box-pokemon-tcg/": {
-   "name": "30th Celebration Greninja ex Box Pokemon TCG",
-   "price": "230 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-eevee-2-pack-blister-pokemon-tcg/": {
-   "name": "30th Celebration Eevee 2-Pack Blister Pokemon TCG",
-   "price": "100 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-elite-trainer-box-etb-pokemon-tcg/": {
-   "name": "30th Celebration Elite Trainer Box (ETB) Pokemon TCG",
-   "price": "600 lei",
-   "in_stock": false,
    "preorder": false
   },
   "https://lootshop.ro/product/30th-celebration-poster-collection-pokemon-tcg/": {
    "name": "30th Celebration Poster Collection Pokemon TCG",
-   "price": "190 lei",
+   "price": "?",
    "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/gem-pack-vol-6-booster-box-pokemon-tcg-cn/": {
-   "name": "Gem Pack Vol. 6 Booster Box Pokemon TCG (CN)",
-   "price": "250 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/gem-pack-vol-5-booster-box-pokemon-tcg-cn/": {
-   "name": "Gem Pack Vol. 5 Booster Box Pokemon TCG (CN)",
-   "price": "300 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/gem-pack-vol-4-booster-box-pokemon-tcg-cn/": {
-   "name": "Gem Pack Vol. 4 Booster Box Pokemon TCG (CN)",
-   "price": "250 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/dream-painting-collection-water-figure-set-pokemon-tcg-cn/": {
-   "name": "Dream Painting Collection Water Figure Set Pokemon TCG (CN)",
-   "price": "180 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/dream-painting-collection-151-figure-set-pokemon-tcg-cn/": {
-   "name": "Dream Painting Collection 151 Figure Set Pokemon TCG (CN)",
-   "price": "180 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-anniversary-celebration-original-partner-card-set-vol-2-pokemon-tcg-cn/": {
-   "name": "30th Anniversary Celebration: Original Partner Card Set Vol.2 Pokemon TCG (CN)",
-   "price": "100 lei",
-   "in_stock": true,
    "preorder": false
   },
   "https://lootshop.ro/product/perfect-order-pachet-sleeved-booster-pack-pokemon-tcg/": {
    "name": "Perfect Order Pachet Sleeved Booster Pokemon TCG",
-   "price": "30 lei",
+   "price": "?",
    "in_stock": true,
    "preorder": false
   },
   "https://lootshop.ro/product/pitch-black-booster-bundle-pokemon-tcg/": {
    "name": "Pitch Black Booster Bundle Pokemon TCG",
-   "price": "200 lei",
+   "price": "?",
    "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/pitch-black-elite-trainer-box-etb-pokemon-tcg/": {
-   "name": "Pitch Black Elite Trainer Box (ETB) Pokemon TCG",
-   "price": "380 lei",
-   "in_stock": false,
    "preorder": false
   },
   "https://lootshop.ro/product/pitch-black-booster-box-pokemon-tcg/": {
    "name": "Pitch Black Booster Box Pokemon TCG",
-   "price": "1000 lei",
+   "price": "?",
    "in_stock": true,
    "preorder": false
   },
   "https://lootshop.ro/product/chaos-rising-pachet-sleeved-booster-pokemon-tcg/": {
    "name": "Chaos Rising Pachet Sleeved Booster Pokemon TCG",
-   "price": "30 lei",
+   "price": "?",
    "in_stock": true,
    "preorder": false
   },
   "https://lootshop.ro/product/chaos-rising-booster-bundle-pokemon-tcg/": {
    "name": "Chaos Rising Booster Bundle Pokemon TCG",
-   "price": "200 lei",
+   "price": "?",
    "in_stock": true,
    "preorder": false
   },
   "https://lootshop.ro/product/chaos-rising-booster-box-pokemon-tcg/": {
    "name": "Chaos Rising Booster Box Pokemon TCG",
-   "price": "1000 lei",
+   "price": "?",
    "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/destined-rivals-elite-trainer-box-etb-pokemon-tcg/": {
-   "name": "Destined Rivals Elite Trainer Box (ETB) Pokemon TCG",
-   "price": "500 lei",
-   "in_stock": false,
    "preorder": false
   },
   "https://lootshop.ro/product/first-partner-illustration-collection-3-pokemon-tcg/": {
    "name": "First Partner Illustration Collection #3 Pokemon TCG",
-   "price": "220 lei",
+   "price": "?",
    "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/perfect-order-booster-box-pokemon-tcg/": {
-   "name": "Perfect Order Booster Box Pokemon TCG",
-   "price": "1100 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/first-partner-illustration-collection-2-pokemon-tcg/": {
-   "name": "First Partner Illustration Collection #2 Pokemon TCG",
-   "price": "200 lei",
-   "in_stock": false,
    "preorder": false
   },
   "https://lootshop.ro/product/chaos-rising-elite-trainer-box-etb-pokemon-tcg/": {
    "name": "Chaos Rising Elite Trainer Box (ETB) Pokemon TCG",
-   "price": "380 lei",
+   "price": "?",
    "in_stock": false,
    "preorder": false
   },
   "https://lootshop.ro/product/30th-celebration-binder-collection-pokemon-tcg/": {
    "name": "30th Celebration Binder Collection Pokemon TCG",
-   "price": "300 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-booster-bundle-pokemon-tcg/": {
-   "name": "30th Celebration Booster Bundle Pokemon TCG",
-   "price": "300 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-mini-tin-pokemon-tcg/": {
-   "name": "30th Celebration Mini Tin Pokemon TCG",
-   "price": "100 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-sylveon-ex-box-pokemon-tcg/": {
-   "name": "30th Celebration Sylveon ex Box Pokemon TCG",
-   "price": "230 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/set-2-x-mega-moonlit-tin-pokemon-tcg/": {
-   "name": "Set 2 x Mega Moonlit Tin Pokemon TCG",
-   "price": "300 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/destined-rivals-pachet-booster-pokemon-tcg/": {
-   "name": "Destined Rivals Pachet Booster Pokemon TCG",
-   "price": "40 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/ascended-heroes-booster-bundle-pokemon-tcg/": {
-   "name": "Ascended Heroes Booster Bundle Pokemon TCG",
-   "price": "250 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/mega-evolutions-pachet-booster-pokemon-tcg/": {
-   "name": "Mega Evolution Pachet Booster Pokemon TCG",
-   "price": "30 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/stellar-crown-pachet-booster-pokemon-tcg/": {
-   "name": "Stellar Crown Pachet Booster Pokemon TCG",
-   "price": "30 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/poke-ball-tin-b25-set-3-pachete-booster/": {
-   "name": "Poke Ball Tin B25 – Set 3 Pachete Booster Pokemon TCG",
-   "price": "95 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/destined-rivals-booster-box/": {
-   "name": "Destined Rivals Booster Box Pokemon TCG",
-   "price": "1500 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/ascended-heroes-mega-meganium-box-pokemon-tcg/": {
-   "name": "Ascended Heroes Mega Meganium Box Pokemon TCG",
-   "price": "180 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/ascended-heroes-mega-emboar-box-pokemon-tcg/": {
-   "name": "Ascended Heroes Mega Emboar Box Pokemon TCG",
-   "price": "180 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/ascended-heroes-mega-feraligatr-box-pokemon-tcg/": {
-   "name": "Ascended Heroes Mega Feraligatr Box Pokemon TCG",
-   "price": "180 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/phantasmal-flames-pachet-booster-pokemon-tcg/": {
-   "name": "Phantasmal Flames Pachet Booster Pokemon TCG",
-   "price": "30 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/mega-evolution-set-3-booster-blister/": {
-   "name": "Mega Evolution Blister – Set 3 Pachete Booster Pokemon TCG",
-   "price": "95 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/perfect-order-pachet-booster-pokemon-tcg/": {
-   "name": "Perfect Order Pachet Booster Pokemon TCG",
-   "price": "30 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/cana-pokemon-charmander/": {
-   "name": "Cană Pokemon – Charmander",
-   "price": "50 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/cana-pokemon-bulbasaur/": {
-   "name": "Cană Pokemon – Bulbasaur",
-   "price": "50 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/cana-pokemon-snorlax/": {
-   "name": "Cană Pokemon – Snorlax",
-   "price": "50 lei",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/lumiose-city-mini-tin-pokemon-tcg/": {
-   "name": "Lumiose City Mini Tin Pokemon TCG",
-   "price": "70 lei",
+   "price": "?",
    "in_stock": false,
    "preorder": false
   }
@@ -961,7 +733,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-booster-bundle": {
    "name": "Pokemon TCG - Delta Reign Booster Bundle",
    "price": "193.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-30th-ex-tin-sylveon": {
