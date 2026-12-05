@@ -4984,12 +4984,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/battle-partners-sv9-jp/pachet-pokemon-tcg-battle-partners-journey-together-booster-pack-jp-scarlet-violet-sv9": {
-   "name": "Pachet Pokémon TCG Battle Partners (Journey Together) Booster Pack (JP) - Scarlet & Violet sv9",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/white-flare-black-bolt-sv11-kr/pachet-pokemon-tcg-scarlet-violet-white-flare-booster-pack-sv11w-kr-booster-pack-coreeana": {
    "name": "Pachet Pokémon TCG: Scarlet & Violet - White Flare Booster Pack SV11W KR Booster Pack (Coreeană)",
    "price": "?",
@@ -5100,12 +5094,6 @@
   },
   "https://pokemania.ro/ninja-spinner-m1-jp/pokemon-tcg-mega-evolution-ninja-spinner-m1-booster-pack-japonez": {
    "name": "Pokémon TCG: Mega Evolution - Ninja Spinner [M1] Booster Pack (Japonez)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-mini-tins-display-asortat": {
-   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Mini Tins Display asortat",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5284,6 +5272,18 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/booster-packs/pokemon-tcg-mega-dream-ex-high-class-booster-pack-chineza-traditionala-10-carti": {
+   "name": "Pokémon TCG: Mega Dream ex High-Class Booster Pack (chineză tradițională - 10 cărți)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-3-editie-japoneza": {
+   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 3 (Ediție japoneză)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5328,18 +5328,6 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/booster-packs/pokemon-tcg-mega-dream-ex-high-class-booster-pack-chineza-traditionala-10-carti": {
-   "name": "Pokémon TCG: Mega Dream ex High-Class Booster Pack (chineză tradițională - 10 cărți)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-3-editie-japoneza": {
-   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 3 (Ediție japoneză)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5676,6 +5664,18 @@
   },
   "https://pokemania.ro/terastal-festival-sv8a-jp/pachet-pokemon-tcg-scarlet-violet-terastal-festival-ex-sv8a-jp-booster-pack-japoneza": {
    "name": "Pachet Pokémon TCG Scarlet & Violet Terastal Festival ex sv8a JP Booster Pack (Japoneza)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/team-rocket-s-glory-sv10a-kr/pachet-pokemon-tcg-scarlet-violet-team-rocket-s-glory-sv10a-mewtwo-giovanni-booster-pack-coreeana": {
+   "name": "Pachet Pokémon TCG: Scarlet & Violet - Team Rocket's Glory SV10A - Mewtwo & Giovanni Booster Pack (Coreeană)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-booster-bundle": {
+   "name": "Pokemon TCG: 30th Celebration Booster Bundle",
    "price": "?",
    "in_stock": false,
    "preorder": false
