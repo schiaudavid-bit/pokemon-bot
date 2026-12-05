@@ -380,12 +380,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://lootshop.ro/product/30th-celebration-ultra-premium-collections-day-night-pokemon-tcg/": {
-   "name": "30th Celebration Ultra-Premium Collections Day & Night Pokemon TCG",
-   "price": "1700 lei",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://lootshop.ro/product/delta-reign-booster-box-pokemon-tcg/": {
    "name": "Delta Reign Booster Box Pokemon TCG",
    "price": "1000 lei",
@@ -394,7 +388,7 @@
   },
   "https://lootshop.ro/product/delta-reign-elite-trainer-box-etb-pokemon-tcg/": {
    "name": "Delta Reign Elite Trainer Box (ETB) Pokemon TCG",
-   "price": "390 lei",
+   "price": "380 lei",
    "in_stock": true,
    "preorder": false
   },
@@ -449,12 +443,6 @@
   "https://lootshop.ro/product/30th-celebration-elite-trainer-box-etb-pokemon-tcg/": {
    "name": "30th Celebration Elite Trainer Box (ETB) Pokemon TCG",
    "price": "600 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://lootshop.ro/product/30th-celebration-poster-collection-pokemon-tcg/": {
-   "name": "30th Celebration Poster Collection Pokemon TCG",
-   "price": "190 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -514,7 +502,7 @@
   },
   "https://lootshop.ro/product/pitch-black-booster-box-pokemon-tcg/": {
    "name": "Pitch Black Booster Box Pokemon TCG",
-   "price": "1000 lei",
+   "price": "1080 lei",
    "in_stock": true,
    "preorder": false
   },
@@ -532,7 +520,7 @@
   },
   "https://lootshop.ro/product/chaos-rising-booster-box-pokemon-tcg/": {
    "name": "Chaos Rising Booster Box Pokemon TCG",
-   "price": "1000 lei",
+   "price": "1080 lei",
    "in_stock": true,
    "preorder": false
   },
@@ -686,6 +674,18 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://lootshop.ro/product/30th-celebration-ultra-premium-collections-day-night-pokemon-tcg/": {
+   "name": "30th Celebration Ultra-Premium Collections Day & Night Pokemon TCG",
+   "price": "1700 lei",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://lootshop.ro/product/30th-celebration-poster-collection-pokemon-tcg/": {
+   "name": "30th Celebration Poster Collection Pokemon TCG",
+   "price": "190 lei",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://lootshop.ro/product/lumiose-city-mini-tin-pokemon-tcg/": {
    "name": "Lumiose City Mini Tin Pokemon TCG",
    "price": "70 lei",
@@ -721,7 +721,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-dragonite-ex": {
    "name": "Pokemon TCG - Fall Tin Mega Dragonite ex",
    "price": "153.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-darkrai-ex": {
@@ -961,7 +961,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-booster-bundle": {
    "name": "Pokemon TCG - Delta Reign Booster Bundle",
    "price": "193.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-30th-ex-tin-sylveon": {
@@ -2773,7 +2773,7 @@
   "https://redgoblin.ro/products/cana-pokemon-320-ml-pikachu-santa-christmas": {
    "name": "Cana Pokemon - 320 ml - Pikachu Santa Christmas",
    "price": "49.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/cana-pokemon-320-ml-grass-partners": {
@@ -6914,6 +6914,12 @@
    "in_stock": true,
    "preorder": true
   },
+  "https://www.tcg-shop.ro/products/pokemon-scarlet-violet-sv10-the-glory-of-team-rocket-booster-box-editie-japoneza": {
+   "name": "Pokémon: Scarlet & Violet SV10 - The Glory of Team Rocket Booster Box - Editie Japoneza",
+   "price": "599 RON",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://www.tcg-shop.ro/products/pokemon-delta-reign-booster-bundle": {
    "name": "Pokemon Delta Reign - Booster Bundle",
    "price": "179 RON",
@@ -6923,18 +6929,6 @@
   "https://www.tcg-shop.ro/products/pokemon-delta-reign-booster-box-display": {
    "name": "Pokemon Delta Reign - Booster Box Display",
    "price": "990 RON",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-mid-autumn-festival-gift-box-2026-editie-chineza": {
-   "name": "Pokemon: Mid-Autumn Festival Gift Box 2026 - Editie Chineza",
-   "price": "185 RON",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-30th-celebration-display-collection-box-espeon-ex-umbreon-ex-editie-chineza": {
-   "name": "Pokemon 30th Celebration Display Collection Box - Espeon ex & Umbreon ex - Editie Chineza",
-   "price": "899 RON",
    "in_stock": true,
    "preorder": false
   },
@@ -6980,12 +6974,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-scarlet-violet-sv10-the-glory-of-team-rocket-booster-box-editie-japoneza": {
-   "name": "Pokémon: Scarlet & Violet SV10 - The Glory of Team Rocket Booster Box - Editie Japoneza",
-   "price": "599 RON",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://www.tcg-shop.ro/products/pokemon-delta-reign-3-pack-blister": {
    "name": "Pokemon Delta Reign 3-Pack Blister",
    "price": "85 RON",
@@ -7010,6 +6998,12 @@
    "in_stock": false,
    "preorder": false
   },
+  "https://www.tcg-shop.ro/products/pokemon-mid-autumn-festival-gift-box-2026-editie-chineza": {
+   "name": "Pokemon: Mid-Autumn Festival Gift Box 2026 - Editie Chineza",
+   "price": "185 RON",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://www.tcg-shop.ro/products/pokemon-30th-celebration-mini-tin": {
    "name": "Pokemon 30th Celebration Mini Tin",
    "price": "69.9 RON",
@@ -7025,6 +7019,12 @@
   "https://www.tcg-shop.ro/products/pokemon-30th-celebration-2-pack-blister": {
    "name": "Pokemon 30th Celebration 2-Pack Blister",
    "price": "79 RON",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-30th-celebration-greninja-ex-box": {
+   "name": "Pokemon 30th Celebration Greninja ex Box",
+   "price": "159 RON",
    "in_stock": false,
    "preorder": false
   },
