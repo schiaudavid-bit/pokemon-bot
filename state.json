@@ -374,12 +374,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://lootshop.ro/product/30th-celebration-ditto-premium-collection-pokemon-tcg/": {
-   "name": "30th Celebration Ditto Premium Collection Pokemon TCG",
-   "price": "400 lei",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://lootshop.ro/product/delta-reign-booster-box-pokemon-tcg/": {
    "name": "Delta Reign Booster Box Pokemon TCG",
    "price": "1000 lei",
@@ -674,6 +668,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://lootshop.ro/product/30th-celebration-ditto-premium-collection-pokemon-tcg/": {
+   "name": "30th Celebration Ditto Premium Collection Pokemon TCG",
+   "price": "400 lei",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://lootshop.ro/product/30th-celebration-ultra-premium-collections-day-night-pokemon-tcg/": {
    "name": "30th Celebration Ultra-Premium Collections Day & Night Pokemon TCG",
    "price": "1700 lei",
@@ -715,7 +715,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-zeraora-ex": {
    "name": "Pokemon TCG - Fall Tin Mega Zeraora ex",
    "price": "153.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-dragonite-ex": {
@@ -2695,7 +2695,7 @@
   "https://redgoblin.ro/products/set-3-pahare-pokemon": {
    "name": "Set 3 Pahare Pokemon",
    "price": "83.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/up-armarouge-ceruledge-9-pocket-pro-binder-for-pokemon": {
@@ -5110,12 +5110,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/ninja-spinner-m1-jp/pokemon-tcg-mega-evolution-ninja-spinner-m1-booster-pack-japonez": {
-   "name": "Pokémon TCG: Mega Evolution - Ninja Spinner [M1] Booster Pack (Japonez)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-mini-tins-display-asortat": {
    "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Mini Tins Display asortat",
    "price": "?",
@@ -5284,6 +5278,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/booster-packs/pokemon-tcg-mega-dream-ex-high-class-booster-pack-chineza-traditionala-10-carti": {
+   "name": "Pokémon TCG: Mega Dream ex High-Class Booster Pack (chineză tradițională - 10 cărți)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5328,12 +5328,6 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/booster-packs/pokemon-tcg-mega-dream-ex-high-class-booster-pack-chineza-traditionala-10-carti": {
-   "name": "Pokémon TCG: Mega Dream ex High-Class Booster Pack (chineză tradițională - 10 cărți)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5928,6 +5922,12 @@
   },
   "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-pokemon-ex-box-sylveon-ex": {
    "name": "Pokemon TCG: 30th Celebration Pokemon ex Box - Sylveon ex",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/ninja-spinner-m1-jp/pokemon-tcg-mega-evolution-ninja-spinner-m1-booster-pack-japonez": {
+   "name": "Pokémon TCG: Mega Evolution - Ninja Spinner [M1] Booster Pack (Japonez)",
    "price": "?",
    "in_stock": false,
    "preorder": false
