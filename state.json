@@ -101,7 +101,7 @@
    "preorder": true
   },
   "https://krit.ro/en/produs/pokemon-tcg-me06-delta-reign-elite-trainer-box": {
-   "name": "Pokemon TCG: ME06 - Delta Reign - Elite Trainer Box 349.99 lei",
+   "name": "− 20 % Pokemon TCG: ME06 - Delta Reign - Elite Trainer Box 279.99 lei 349.99 lei",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -715,7 +715,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-zeraora-ex": {
    "name": "Pokemon TCG - Fall Tin Mega Zeraora ex",
    "price": "153.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-dragonite-ex": {
@@ -949,7 +949,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-premium-checklane-blister-delphox": {
    "name": "Pokemon TCG - Delta Reign Premium Checklane Blister - Delphox",
    "price": "45.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-booster-display": {
@@ -4966,12 +4966,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/temporal-forces/pachet-carti-pokemon-tcg-scarlet-violet-5-temporal-forces-en-factory-sealed-booster-pack-1-pachet-booster": {
-   "name": "Pachet Carti Pokémon TCG: Scarlet & Violet 5 Temporal Forces EN Factory Sealed Booster Pack - 1 Pachet Booster",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/151/pachet-pokemon-scarlet-violet-151-booster-pack-jp-factory-sealed-1-pachet-booster-japoneza": {
    "name": "Pachet Pokémon Scarlet & Violet 151 Booster Pack JP Factory Sealed - 1 Pachet Booster (Japoneza)",
    "price": "?",
@@ -5206,12 +5200,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/perfect-order/pokemon-tcg-mega-evolution-perfect-order-booster-display-box-36-pachete": {
-   "name": "Pokémon TCG: Mega Evolution-Perfect Order Booster Display Box (36 pachete)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/the-glory-of-team-rocket-sv10-jp/pokemon-tcg-scarlet-violet-the-glory-of-team-rocket-booster-display-box-japanese": {
    "name": "Pokémon TCG: Scarlet & Violet - The Glory of Team Rocket Booster Display Box (Japanese) 🚀🌑💼",
    "price": "?",
@@ -5224,8 +5212,20 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/perfect-order/pokemon-tcg-mega-evolution-perfect-order-booster-display-box-36-pachete": {
+   "name": "Pokémon TCG: Mega Evolution-Perfect Order Booster Display Box (36 pachete)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/celebrations/pachet-carti-pokemon-tcg-celebrations-2021-sarbatorim-25-de-ani-de-pokemon": {
    "name": "Pachet Carti Pokémon TCG Celebrations (2021) - Sărbătorim 25 de Ani de Pokémon! 🎉",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/mega-evolution/pokemon-tcg-pokemon-tcg-mega-zygarde-ex-premium-collection": {
+   "name": "Pokémon TCG: Pokémon TCG: Mega Zygarde ex Premium Collection",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5254,12 +5254,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/mega-evolution/pokemon-tcg-pokemon-tcg-mega-zygarde-ex-premium-collection": {
-   "name": "Pokémon TCG: Pokémon TCG: Mega Zygarde ex Premium Collection",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-9-editie-japoneza": {
    "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 9 (Ediție japoneză)",
    "price": "?",
@@ -5280,6 +5274,12 @@
   },
   "https://pokemania.ro/vstar-universe/pokemon-tcg-vstar-universes-s12a-jp-booster-pack-10-casti-jp": {
    "name": "Pokémon TCG: VSTAR Universes s12a JP Booster Pack - 10 Căsți (JP)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/booster-packs/pokemon-tcg-mega-dream-ex-high-class-booster-pack-chineza-traditionala-10-carti": {
+   "name": "Pokémon TCG: Mega Dream ex High-Class Booster Pack (chineză tradițională - 10 cărți)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5328,12 +5328,6 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/booster-packs/pokemon-tcg-mega-dream-ex-high-class-booster-pack-chineza-traditionala-10-carti": {
-   "name": "Pokémon TCG: Mega Dream ex High-Class Booster Pack (chineză tradițională - 10 cărți)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5656,6 +5650,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/temporal-forces/pachet-carti-pokemon-tcg-scarlet-violet-5-temporal-forces-en-factory-sealed-booster-pack-1-pachet-booster": {
+   "name": "Pachet Carti Pokémon TCG: Scarlet & Violet 5 Temporal Forces EN Factory Sealed Booster Pack - 1 Pachet Booster",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://pokemania.ro/trick-or-trade-2024/pokemon-tcg-pachet-booster-trick-or-trade-2024-mini-booster-pack": {
    "name": "Pokémon TCG Pachet BOOster Trick or Trade (2024) - Mini Booster Pack",
    "price": "?",
@@ -5692,12 +5692,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-booster-bundle": {
-   "name": "Pokemon TCG: 30th Celebration Booster Bundle",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/journey-together/pachet-carti-pokemon-tcg-journey-together-booster-pack-scarlet-violet-9-10-carti": {
    "name": "Pachet Carti Pokémon TCG Journey Together Booster Pack - Scarlet & Violet 9 (10 Carti)",
    "price": "?",
@@ -5706,6 +5700,12 @@
   },
   "https://pokemania.ro/destined-rivals/cutie-display-booster-pokemon-tcg-destined-rivals-team-rocket-scarlet-violet-sv10-36-de-pachete": {
    "name": "Cutie Display Booster Pokémon TCG Destined Rivals (Team Rocket) - Scarlet & Violet sv10 (36 de Pachete)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-booster-bundle": {
+   "name": "Pokemon TCG: 30th Celebration Booster Bundle",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5728,18 +5728,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-elite-trainer-box": {
-   "name": "Pokemon TCG: 30th Celebration Elite Trainer Box",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-mini-tins-assorted": {
-   "name": "Pokemon TCG: 30th Celebration Mini Tins (assorted)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/munikis-zero-jp/pokemon-tcg-mega-evolution-munikis-zero-jp-ma3-japoneza": {
    "name": "Pokémon TCG: Mega Evolution - Munikis Zero (JP) MA3 (japoneză)",
    "price": "?",
@@ -5754,6 +5742,18 @@
   },
   "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-white-flare-elite-trainer-box": {
    "name": "Pokémon TCG: Scarlet & Violet - White Flare Elite Trainer Box 🔥",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-elite-trainer-box": {
+   "name": "Pokemon TCG: 30th Celebration Elite Trainer Box",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-mini-tins-assorted": {
+   "name": "Pokemon TCG: 30th Celebration Mini Tins (assorted)",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5800,20 +5800,14 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-booster-box-36-packs": {
-   "name": "Pokémon TCG: Mega Evolution - Delta Reign Booster Box 36 Packs",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-black-bolt-elite-trainer-box": {
    "name": "Pokémon TCG: Scarlet & Violet - Black Bolt Elite Trainer Box ⚡",
    "price": "?",
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-booster-bundle-6-booster-packs": {
-   "name": "Pokemon TCG: Mega Evolution - Delta Reign Booster Bundle (6 Booster Packs)",
+  "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-booster-box-36-packs": {
+   "name": "Pokémon TCG: Mega Evolution - Delta Reign Booster Box 36 Packs",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5838,6 +5832,12 @@
   },
   "https://pokemania.ro/perfect-order/pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box": {
    "name": "Pokémon TCG: Mega Evolution-Perfect Order Elite Trainer Box",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-booster-bundle-6-booster-packs": {
+   "name": "Pokemon TCG: Mega Evolution - Delta Reign Booster Bundle (6 Booster Packs)",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5884,12 +5884,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-binder-collection": {
-   "name": "Pokemon TCG: 30th Celebration Binder Collection",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-ascended-heroes-first-partners-deluxe-pin-collection": {
    "name": "Pokémon TCG: Ascended Heroes First Partners Deluxe Pin Collection",
    "price": "?",
@@ -5898,12 +5892,6 @@
   },
   "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-black-bolt-booster-bundle": {
    "name": "Pokémon TCG: Scarlet & Violet—Black Bolt Booster Bundle ⚡💨",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-poster-collection": {
-   "name": "Pokemon TCG: 30th Celebration Poster Collection",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5920,8 +5908,14 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-pokemon-ex-box-sylveon-ex": {
-   "name": "Pokemon TCG: 30th Celebration Pokemon ex Box - Sylveon ex",
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-poster-collection": {
+   "name": "Pokemon TCG: 30th Celebration Poster Collection",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-binder-collection": {
+   "name": "Pokemon TCG: 30th Celebration Binder Collection",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5938,6 +5932,12 @@
    "in_stock": false,
    "preorder": false
   },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-pokemon-ex-box-sylveon-ex": {
+   "name": "Pokemon TCG: 30th Celebration Pokemon ex Box - Sylveon ex",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://pokemania.ro/perfect-order/set-pokemon-tcg-mega-evolution-perfect-order-booster-bundle-6-pachete": {
    "name": "Set Pokémon TCG: Mega Evolution - Perfect Order Booster Bundle (6 Pachete)",
    "price": "?",
@@ -5946,12 +5946,6 @@
   },
   "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-build-battle-box": {
    "name": "Pokémon TCG: Mega Evolution - Delta Reign Build & Battle Box",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-figure-collection-mew": {
-   "name": "Pokemon TCG: 30th Celebration Figure Collection - Mew",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5974,20 +5968,14 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
-   "name": "Pokemon TCG: 30th Celebration Figure Collection - Mewtwo",
+  "https://pokemania.ro/abyss-eye-jp-m5/pokemon-tcg-mega-evolution-abyss-eye-booster-pack-jp-m5-japanese": {
+   "name": "Pokémon TCG: Mega Evolution - Abyss Eye Booster Pack (JP) M5 (Japanese)",
    "price": "?",
    "in_stock": false,
    "preorder": false
   },
   "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-white-flare-black-bolt-booster-bundle-duo": {
    "name": "Pokémon TCG: Scarlet & Violet - White Flare & Black Bolt Booster Bundle Duo 💨⚡🎁",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/abyss-eye-jp-m5/pokemon-tcg-mega-evolution-abyss-eye-booster-pack-jp-m5-japanese": {
-   "name": "Pokémon TCG: Mega Evolution - Abyss Eye Booster Pack (JP) M5 (Japanese)",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6010,8 +5998,8 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-battle-deck-espeon-ex": {
-   "name": "Pokemon TCG: 30th Celebration Battle Deck - Espeon ex",
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-figure-collection-mew": {
+   "name": "Pokemon TCG: 30th Celebration Figure Collection - Mew",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6036,6 +6024,18 @@
   },
   "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-colectia-de-autocolante-tech-ascended-heroes-charmander": {
    "name": "Pokémon TCG: Mega Evolution - Colecția de autocolante Tech Ascended Heroes Charmander",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/mega-evolution/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-en": {
+   "name": "Pokémon TCG: Team Rockets Moltres Ex Ultra Premium Collection EN",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/destined-rivals/set-pokemon-tcg-team-rocket-s-mewtwo-ex-box": {
+   "name": "Set Pokémon TCG: Team Rocket's Mewtwo ex Box",
    "price": "?",
    "in_stock": false,
    "preorder": false
