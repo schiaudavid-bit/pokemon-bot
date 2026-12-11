@@ -721,7 +721,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-dragonite-ex": {
    "name": "Pokemon TCG - Fall Tin Mega Dragonite ex",
    "price": "153.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-darkrai-ex": {
@@ -763,7 +763,7 @@
   "https://redgoblin.ro/products/cana-pokemon-320-ml-gengar-mimikyu": {
    "name": "Cana Pokemon - 320 ml - Gengar & Mimikyu",
    "price": "63.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/suport-pahare-ceramica-pokemon-charizard": {
@@ -829,7 +829,7 @@
   "https://redgoblin.ro/products/set-2-figurine-pokemon-clip-n-go-minccino-repeat-ball": {
    "name": "Set 2 Figurine Pokemon - Clip n Go, Minccino + Repeat Ball",
    "price": "63.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-2-figurine-pokemon-clip-n-go-shinx-ultra-ball": {
@@ -5110,14 +5110,14 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-mini-tins-display-asortat": {
-   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Mini Tins Display asortat",
+  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-3-pack-blister": {
+   "name": "Pokémon TCG: Mega Evolution-Chaos Rising 3-Pack Blister",
    "price": "?",
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-3-pack-blister": {
-   "name": "Pokémon TCG: Mega Evolution-Chaos Rising 3-Pack Blister",
+  "https://pokemania.ro/supercharged-breaker-sv8-kr/cutie-pokemon-tcg-scarlet-violet-supercharged-breaker-sv8-kr-booster-box-korean": {
+   "name": "Cutie Pokémon TCG: Scarlet & Violet - Supercharged Breaker sv8 KR Booster Box (Korean)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5136,12 +5136,6 @@
   },
   "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-pack-10-carti": {
    "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Pack (10 cărți)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/supercharged-breaker-sv8-kr/cutie-pokemon-tcg-scarlet-violet-supercharged-breaker-sv8-kr-booster-box-korean": {
-   "name": "Cutie Pokémon TCG: Scarlet & Violet - Supercharged Breaker sv8 KR Booster Box (Korean)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5260,18 +5254,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-ascended-heroes-mega-emboar-ex-box": {
-   "name": "Pokémon TCG: Ascended Heroes Mega Emboar ex Box",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-ascended-heroes-mega-feraligatr-ex-box": {
-   "name": "Pokémon TCG: Ascended Heroes Mega Feraligatr ex Box",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/vstar-universe/pokemon-tcg-vstar-universes-s12a-jp-booster-pack-10-casti-jp": {
    "name": "Pokémon TCG: VSTAR Universes s12a JP Booster Pack - 10 Căsți (JP)",
    "price": "?",
@@ -5280,6 +5262,24 @@
   },
   "https://pokemania.ro/booster-packs/pokemon-tcg-mega-dream-ex-high-class-booster-pack-chineza-traditionala-10-carti": {
    "name": "Pokémon TCG: Mega Dream ex High-Class Booster Pack (chineză tradițională - 10 cărți)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-3-editie-japoneza": {
+   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 3 (Ediție japoneză)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/unova-white-flare-black-bolt/cutie-booster-display-box-pokemon-tcg-white-flare-reshiram-jp-sv11w-japoneza-20-pachete": {
+   "name": "Cutie Booster Display Box Pokémon TCG White Flare - Reshiram JP (SV11W Japoneză) - 20 Pachete",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/promo-packs/pokemon-tcg-mcdonald-s-promo-card-pack-sealed-japonez": {
+   "name": "Pokémon TCG: McDonald's Promo Card Pack - Sealed (Japonez)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5328,24 +5328,6 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-3-editie-japoneza": {
-   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 3 (Ediție japoneză)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/unova-white-flare-black-bolt/cutie-booster-display-box-pokemon-tcg-white-flare-reshiram-jp-sv11w-japoneza-20-pachete": {
-   "name": "Cutie Booster Display Box Pokémon TCG White Flare - Reshiram JP (SV11W Japoneză) - 20 Pachete",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/promo-packs/pokemon-tcg-mcdonald-s-promo-card-pack-sealed-japonez": {
-   "name": "Pokémon TCG: McDonald's Promo Card Pack - Sealed (Japonez)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5788,12 +5770,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-2-pack-blister": {
-   "name": "Pokemon TCG: 30th Celebration 2-Pack Blister",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/phantasmal-flames/pokemon-tcg-spring-charizard-ex-tin-26q1": {
    "name": "Pokemon TCG: Spring Charizard ex Tin 26Q1",
    "price": "?",
@@ -5802,6 +5778,12 @@
   },
   "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-black-bolt-elite-trainer-box": {
    "name": "Pokémon TCG: Scarlet & Violet - Black Bolt Elite Trainer Box ⚡",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-2-pack-blister": {
+   "name": "Pokemon TCG: 30th Celebration 2-Pack Blister",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5968,6 +5950,12 @@
    "in_stock": false,
    "preorder": false
   },
+  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-mini-tins-display-asortat": {
+   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Mini Tins Display asortat",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://pokemania.ro/abyss-eye-jp-m5/pokemon-tcg-mega-evolution-abyss-eye-booster-pack-jp-m5-japanese": {
    "name": "Pokémon TCG: Mega Evolution - Abyss Eye Booster Pack (JP) M5 (Japanese)",
    "price": "?",
@@ -6000,12 +5988,6 @@
   },
   "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-figure-collection-mew": {
    "name": "Pokemon TCG: 30th Celebration Figure Collection - Mew",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-tech-sticker-collection-lucario": {
-   "name": "Pokemon TCG: 30th Celebration Tech Sticker Collection - Lucario",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6052,8 +6034,8 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
-   "name": "Pokemon TCG: 30th Celebration Tech Sticker Collection - Alolan Exeggutor",
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-tech-sticker-collection-lucario": {
+   "name": "Pokemon TCG: 30th Celebration Tech Sticker Collection - Lucario",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6072,6 +6054,12 @@
   },
   "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-ex-tin": {
    "name": "Pokemon TCG: 30th Celebration ex Tin",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
+   "name": "Pokemon TCG: 30th Celebration Tech Sticker Collection - Alolan Exeggutor",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6124,12 +6112,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-ditto-premium-collection": {
-   "name": "Pokemon TCG: 30th Celebration Ditto Premium Collection",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-2-pack-blister": {
    "name": "Pokémon TCG: Mega Evolution - Ascended Heroes 2-Pack Blister",
    "price": "?",
@@ -6138,6 +6120,12 @@
   },
   "https://pokemania.ro/prismatic-evolutions/pokemon-tcg-scarlet-violet-prismatic-evolutions-super-premium-collection": {
    "name": "Pokémon TCG: Scarlet & Violet—Prismatic Evolutions Super-Premium Collection ✨🌈",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-ditto-premium-collection": {
+   "name": "Pokemon TCG: 30th Celebration Ditto Premium Collection",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6396,6 +6384,18 @@
   },
   "https://pokemania.ro/unova-white-flare-black-bolt/bundle-pokemon-tcg-s-v-white-flare-black-bolt-colectie-stickere-tehnice": {
    "name": "Bundle Pokémon TCG S&V - White Flare & Black Bolt Colecție Stickere Tehnice 📱✨",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/journey-together/pokemon-tcg-journey-together-elite-trainer-box-scarlet-violet-9": {
+   "name": "Pokémon TCG Journey Together Elite Trainer Box - Scarlet & Violet 9",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/temporal-forces/pachet-pokemon-temporal-forces-booster-pack-jp-factory-sealed-1-pachet-booster-sv5k-japoneza": {
+   "name": "Pachet Pokémon Temporal Forces Booster Pack JP Factory Sealed - 1 Pachet Booster SV5K (Japoneza)",
    "price": "?",
    "in_stock": false,
    "preorder": false
