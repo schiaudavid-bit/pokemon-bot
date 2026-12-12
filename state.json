@@ -124,12 +124,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://krit.ro/en/produs/pokemon-jp-ninja-spinner-booster-box": {
-   "name": "− 10 % Pokemon JP - Ninja Spinner - Booster Box 539.10 lei 599.00 lei",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://krit.ro/en/produs/pokemon-tcg-mega-evolutions-nihil-zero-m3-booster-display-30-packs-jp": {
    "name": "− 10 % Pokémon TCG Mega Evolutions Nihil Zero M3 Booster Display (30 Packs) (JP) 539.10 lei 599.00 lei",
    "price": "?",
@@ -216,6 +210,12 @@
   },
   "https://krit.ro/en/produs/pokemon-tcg-me06-delta-reign-3-pack-blister-seel": {
    "name": "Pokemon TCG: ME06 - Delta Reign - 3-Pack Blister (Seel) 83.99 lei",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://krit.ro/en/produs/pokemon-jp-ninja-spinner-booster-box": {
+   "name": "Pokemon JP - Ninja Spinner - Booster Box 599.00 lei",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -715,13 +715,13 @@
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-zeraora-ex": {
    "name": "Pokemon TCG - Fall Tin Mega Zeraora ex",
    "price": "153.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-dragonite-ex": {
    "name": "Pokemon TCG - Fall Tin Mega Dragonite ex",
    "price": "153.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-fall-tin-mega-darkrai-ex": {
@@ -739,7 +739,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-booster-pack": {
    "name": "Pokemon TCG - Delta Reign Booster Pack",
    "price": "33.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/hanorac-cu-gluga-pokemon-halloween-mimikyu": {
@@ -895,7 +895,7 @@
   "https://redgoblin.ro/products/cana-pokemon-320-ml-lugia": {
    "name": "Cana Pokemon - 320 ml - Lugia",
    "price": "79.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/cana-pokemon-320-ml-ho-oh": {
@@ -943,7 +943,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-premium-checklane-blister-ampharos": {
    "name": "Pokemon TCG - Delta Reign Premium Checklane Blister - Ampharos",
    "price": "45.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-premium-checklane-blister-delphox": {
@@ -1093,7 +1093,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-world-champions-decks-2025-joltdengo": {
    "name": "Pokemon TCG - World Champions Decks 2025 - Joltdengo",
    "price": "134.10 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-me05-pitch-black-elite-trainer-box": {
@@ -3145,7 +3145,7 @@
   "https://redgoblin.ro/products/cookie-jar-pokemon-pokeball": {
    "name": "Cookie Jar Pokemon - Pokeball",
    "price": "249.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-2-pahare-pokemon-magikarp-gyarados": {
@@ -5110,6 +5110,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-mini-tins-display-asortat": {
+   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Mini Tins Display asortat",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-3-pack-blister": {
    "name": "Pokémon TCG: Mega Evolution-Chaos Rising 3-Pack Blister",
    "price": "?",
@@ -5254,6 +5260,18 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-ascended-heroes-mega-emboar-ex-box": {
+   "name": "Pokémon TCG: Ascended Heroes Mega Emboar ex Box",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-ascended-heroes-mega-feraligatr-ex-box": {
+   "name": "Pokémon TCG: Ascended Heroes Mega Feraligatr ex Box",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/vstar-universe/pokemon-tcg-vstar-universes-s12a-jp-booster-pack-10-casti-jp": {
    "name": "Pokémon TCG: VSTAR Universes s12a JP Booster Pack - 10 Căsți (JP)",
    "price": "?",
@@ -5262,24 +5280,6 @@
   },
   "https://pokemania.ro/booster-packs/pokemon-tcg-mega-dream-ex-high-class-booster-pack-chineza-traditionala-10-carti": {
    "name": "Pokémon TCG: Mega Dream ex High-Class Booster Pack (chineză tradițională - 10 cărți)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-3-editie-japoneza": {
-   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 3 (Ediție japoneză)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/unova-white-flare-black-bolt/cutie-booster-display-box-pokemon-tcg-white-flare-reshiram-jp-sv11w-japoneza-20-pachete": {
-   "name": "Cutie Booster Display Box Pokémon TCG White Flare - Reshiram JP (SV11W Japoneză) - 20 Pachete",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/promo-packs/pokemon-tcg-mcdonald-s-promo-card-pack-sealed-japonez": {
-   "name": "Pokémon TCG: McDonald's Promo Card Pack - Sealed (Japonez)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5328,6 +5328,24 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-3-editie-japoneza": {
+   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 3 (Ediție japoneză)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/unova-white-flare-black-bolt/cutie-booster-display-box-pokemon-tcg-white-flare-reshiram-jp-sv11w-japoneza-20-pachete": {
+   "name": "Cutie Booster Display Box Pokémon TCG White Flare - Reshiram JP (SV11W Japoneză) - 20 Pachete",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/promo-packs/pokemon-tcg-mcdonald-s-promo-card-pack-sealed-japonez": {
+   "name": "Pokémon TCG: McDonald's Promo Card Pack - Sealed (Japonez)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5512,14 +5530,14 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/mega-evolution/pokemon-deck-crafter-s-collection-meowth-ex-2026-pokemon-tcg": {
-   "name": "Pokemon Deck Crafter's Collection, Meowth ex, 2026 Pokemon TCG",
+  "https://pokemania.ro/expansiuni-pokemon-tcg/pokemon-tcg-cutia-de-aur-a-25-a-aniversare-sigilata-coreeana": {
+   "name": "Pokémon TCG: Cutia de aur a 25-a aniversare (sigilată Coreeana)",
    "price": "?",
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/expansiuni-pokemon-tcg/pokemon-tcg-cutia-de-aur-a-25-a-aniversare-sigilata-coreeana": {
-   "name": "Pokémon TCG: Cutia de aur a 25-a aniversare (sigilată Coreeana)",
+  "https://pokemania.ro/mega-evolution/pokemon-deck-crafter-s-collection-meowth-ex-2026-pokemon-tcg": {
+   "name": "Pokemon Deck Crafter's Collection, Meowth ex, 2026 Pokemon TCG",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5946,12 +5964,6 @@
   },
   "https://pokemania.ro/first-partner/pokemon-tcg-first-partner-illustration-collection-series-1": {
    "name": "Pokémon TCG: First Partner - Illustration Collection - Series 1",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-mini-tins-display-asortat": {
-   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Mini Tins Display asortat",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6384,18 +6396,6 @@
   },
   "https://pokemania.ro/unova-white-flare-black-bolt/bundle-pokemon-tcg-s-v-white-flare-black-bolt-colectie-stickere-tehnice": {
    "name": "Bundle Pokémon TCG S&V - White Flare & Black Bolt Colecție Stickere Tehnice 📱✨",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/journey-together/pokemon-tcg-journey-together-elite-trainer-box-scarlet-violet-9": {
-   "name": "Pokémon TCG Journey Together Elite Trainer Box - Scarlet & Violet 9",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/temporal-forces/pachet-pokemon-temporal-forces-booster-pack-jp-factory-sealed-1-pachet-booster-sv5k-japoneza": {
-   "name": "Pachet Pokémon Temporal Forces Booster Pack JP Factory Sealed - 1 Pachet Booster SV5K (Japoneza)",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6902,17 +6902,47 @@
   }
  },
  "TCG Shop": {
-  "https://www.tcg-shop.ro/products/pokemon-mega-aura-seeker-m7-booster-box-30-pachete-editie-japoneza": {
-   "name": "Pokémon Mega: Aura Seeker M7 Booster Box (30 pachete) - Editie Japoneza",
-   "price": "599 RON",
-   "in_stock": true,
-   "preorder": true
-  },
   "https://www.tcg-shop.ro/products/pokemon-gem-pack-vol-7-booster-box-s-chn-editie-chineza": {
    "name": "Pokemon Gem Pack Vol 7 Booster Box (S-CHN) - Editie Chineza",
    "price": "255 RON",
    "in_stock": true,
    "preorder": true
+  },
+  "https://www.tcg-shop.ro/products/pokemon-nihil-zero-m3-booster-box-editie-japoneza": {
+   "name": "Pokemon Nihil Zero M3 Booster Box - Editie Japoneza",
+   "price": "365 RON",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-mega-brave-m1l-booster-box-editie-japoneza": {
+   "name": "Pokemon Mega Brave M1L Booster Box - Editie Japoneza",
+   "price": "399 RON",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-mega-symphonia-m1s-booster-box-editie-japoneza": {
+   "name": "Pokemon Mega Symphonia M1S Booster Box - Editie Japoneza",
+   "price": "399 RON",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-ninja-spinner-m4-booster-box-editie-japoneza": {
+   "name": "Pokemon Ninja Spinner M4 Booster Box - Editie Japoneza",
+   "price": "399 RON",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-abyss-eye-m5-booster-box-editie-japoneza": {
+   "name": "Pokemon Abyss Eye M5 Booster Box - Editie Japoneza",
+   "price": "399 RON",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-mega-aura-seeker-m7-booster-box-30-pachete-editie-japoneza": {
+   "name": "Pokémon Mega: Aura Seeker M7 Booster Box (30 pachete) - Editie Japoneza",
+   "price": "599 RON",
+   "in_stock": true,
+   "preorder": false
   },
   "https://www.tcg-shop.ro/products/pokemon-scarlet-violet-sv10-the-glory-of-team-rocket-booster-box-editie-japoneza": {
    "name": "Pokémon: Scarlet & Violet SV10 - The Glory of Team Rocket Booster Box - Editie Japoneza",
@@ -6948,36 +6978,6 @@
    "name": "Pokemon Collect 151 Hope Coin Set S - Editie Chinezeasca",
    "price": "115 RON",
    "in_stock": true,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-nihil-zero-m3-booster-box-editie-japoneza": {
-   "name": "Pokemon Nihil Zero M3 Booster Box - Editie Japoneza",
-   "price": "365 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-mega-brave-m1l-booster-box-editie-japoneza": {
-   "name": "Pokemon Mega Brave M1L Booster Box - Editie Japoneza",
-   "price": "399 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-mega-symphonia-m1s-booster-box-editie-japoneza": {
-   "name": "Pokemon Mega Symphonia M1S Booster Box - Editie Japoneza",
-   "price": "399 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-ninja-spinner-m4-booster-box-editie-japoneza": {
-   "name": "Pokemon Ninja Spinner M4 Booster Box - Editie Japoneza",
-   "price": "399 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-abyss-eye-m5-booster-box-editie-japoneza": {
-   "name": "Pokemon Abyss Eye M5 Booster Box - Editie Japoneza",
-   "price": "399 RON",
-   "in_stock": false,
    "preorder": false
   },
   "https://www.tcg-shop.ro/products/pokemon-delta-reign-3-pack-blister": {
