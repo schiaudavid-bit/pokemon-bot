@@ -100,12 +100,6 @@
    "in_stock": true,
    "preorder": true
   },
-  "https://krit.ro/en/produs/pokemon-tcg-me06-delta-reign-elite-trainer-box": {
-   "name": "− 20 % Pokemon TCG: ME06 - Delta Reign - Elite Trainer Box 279.99 lei 349.99 lei",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://krit.ro/en/produs/pokemon-tcg-me06-delta-reign-booster-box": {
    "name": "− 15 % Pokemon TCG: ME06 - Delta Reign - Booster Box 849.99 lei 999.99 lei",
    "price": "?",
@@ -210,6 +204,12 @@
   },
   "https://krit.ro/en/produs/pokemon-tcg-me06-delta-reign-3-pack-blister-seel": {
    "name": "Pokemon TCG: ME06 - Delta Reign - 3-Pack Blister (Seel) 83.99 lei",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://krit.ro/en/produs/pokemon-tcg-me06-delta-reign-elite-trainer-box": {
+   "name": "− 20 % Pokemon TCG: ME06 - Delta Reign - Elite Trainer Box 279.99 lei 349.99 lei",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -694,6 +694,42 @@
   }
  },
  "Red Goblin": {
+  "https://redgoblin.ro/products/pokemon-tcg-30th-tech-sticker-collection-lucario": {
+   "name": "Pokemon TCG - 30th Tech Sticker Collection - Lucario",
+   "price": "119.00 lei",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://redgoblin.ro/products/pokemon-tcg-30th-tech-sticker-collection-alolan-exeggutor": {
+   "name": "Pokemon TCG - 30th Tech Sticker Collection - Alolan Exeggutor",
+   "price": "119.00 lei",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://redgoblin.ro/products/pokemon-tcg-30th-ultra-premium-collection-night": {
+   "name": "Pokemon TCG - 30th Ultra-Premium Collection - Night",
+   "price": "1699.00 lei",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://redgoblin.ro/products/pokemon-tcg-30th-ultra-premium-collection-day": {
+   "name": "Pokemon TCG - 30th Ultra-Premium Collection - Day",
+   "price": "1699.00 lei",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://redgoblin.ro/products/pokemon-tcg-30th-figure-collection-mew": {
+   "name": "Pokemon TCG - 30th Figure Collection - Mew",
+   "price": "239.00 lei",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://redgoblin.ro/products/pokemon-tcg-30th-figure-collection-mewtwo": {
+   "name": "Pokemon TCG - 30th Figure Collection - Mewtwo",
+   "price": "239.00 lei",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-build-battle": {
    "name": "Pokemon TCG - Delta Reign Build & Battle",
    "price": "149.00 lei",
@@ -823,7 +859,7 @@
   "https://redgoblin.ro/products/set-2-figurine-pokemon-clip-n-go-tandemaus-friend-ball": {
    "name": "Set 2 Figurine Pokemon - Clip n Go, Tandemaus + Friend Ball",
    "price": "63.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-2-figurine-pokemon-clip-n-go-minccino-repeat-ball": {
@@ -1020,7 +1056,7 @@
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-30th-elite-trainer-box": {
    "name": "Pokemon TCG - 30th Elite Trainer Box",
-   "price": "599.00 lei",
+   "price": "499.00 lei",
    "in_stock": false,
    "preorder": true
   },
@@ -3855,12 +3891,6 @@
    "price": "49.00 lei",
    "in_stock": false,
    "preorder": false
-  },
-  "https://redgoblin.ro/products/set-3-figurine-evolution-pokemon-pichu-pikachu-raichu": {
-   "name": "Set 3 Figurine Evolution Pokemon Pichu, Pikachu & Raichu",
-   "price": "159.00 lei",
-   "in_stock": false,
-   "preorder": false
   }
  },
  "TCG Arena": {
@@ -5836,12 +5866,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-booster-pack-10-cards": {
-   "name": "Pokemon TCG: 30th Celebration Booster Pack (10 Cards)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/mega-brave-kr/pokemon-tcg-pack-mega-brave-booster-pack-m1l-mega-lucario-kr-booster-pack-coreean": {
    "name": "Pokémon TCG Pack: Mega Brave Booster Pack (M1L) - Mega Lucario KR Booster Pack (coreean)",
    "price": "?",
@@ -5856,6 +5880,12 @@
   },
   "https://pokemania.ro/perfect-order/pokemon-tcg-mega-evolution-perfect-order-booster-pack-10-carti": {
    "name": "Pokémon TCG: Mega Evolution-Perfect Order Booster Pack (10 cărți)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-booster-pack-10-cards": {
+   "name": "Pokemon TCG: 30th Celebration Booster Pack (10 Cards)",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5902,12 +5932,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-poster-collection": {
-   "name": "Pokemon TCG: 30th Celebration Poster Collection",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-binder-collection": {
    "name": "Pokemon TCG: 30th Celebration Binder Collection",
    "price": "?",
@@ -5926,8 +5950,8 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-pokemon-ex-box-sylveon-ex": {
-   "name": "Pokemon TCG: 30th Celebration Pokemon ex Box - Sylveon ex",
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-poster-collection": {
+   "name": "Pokemon TCG: 30th Celebration Poster Collection",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5938,8 +5962,8 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-pokemon-ex-box-greninja-ex": {
-   "name": "Pokemon TCG: 30th Celebration Pokemon ex Box - Greninja ex",
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-pokemon-ex-box-sylveon-ex": {
+   "name": "Pokemon TCG: 30th Celebration Pokemon ex Box - Sylveon ex",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5958,6 +5982,12 @@
   },
   "https://pokemania.ro/first-partner/pokemon-tcg-first-partner-illustration-collection-series-1": {
    "name": "Pokémon TCG: First Partner - Illustration Collection - Series 1",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-pokemon-ex-box-greninja-ex": {
+   "name": "Pokemon TCG: 30th Celebration Pokemon ex Box - Greninja ex",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -5992,12 +6022,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-figure-collection-mew": {
-   "name": "Pokemon TCG: 30th Celebration Figure Collection - Mew",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://pokemania.ro/prismatic-evolutions/pachet-carti-pokemon-tcg-s-v-8-5-prismatic-evolutions-en-booster-pack-1-pachet-booster": {
    "name": "Pachet Carti Pokémon TCG S&V 8.5 Prismatic Evolutions EN Booster Pack - 1 Pachet Booster",
    "price": "?",
@@ -6028,20 +6052,8 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
-   "name": "Pokemon TCG: 30th Celebration Figure Collection - Mewtwo",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-battle-deck-espeon-ex": {
-   "name": "Pokemon TCG: 30th Celebration Battle Deck - Espeon ex",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-tech-sticker-collection-lucario": {
-   "name": "Pokemon TCG: 30th Celebration Tech Sticker Collection - Lucario",
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-figure-collection-mew": {
+   "name": "Pokemon TCG: 30th Celebration Figure Collection - Mew",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6064,8 +6076,20 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
-   "name": "Pokemon TCG: 30th Celebration Tech Sticker Collection - Alolan Exeggutor",
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-figure-collection-mewtwo": {
+   "name": "Pokemon TCG: 30th Celebration Figure Collection - Mewtwo",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-battle-deck-espeon-ex": {
+   "name": "Pokemon TCG: 30th Celebration Battle Deck - Espeon ex",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-tech-sticker-collection-lucario": {
+   "name": "Pokemon TCG: 30th Celebration Tech Sticker Collection - Lucario",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6124,14 +6148,14 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/prismatic-evolutions/pokemon-tcg-scarlet-violet-prismatic-evolutions-super-premium-collection": {
-   "name": "Pokémon TCG: Scarlet & Violet—Prismatic Evolutions Super-Premium Collection ✨🌈",
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
+   "name": "Pokemon TCG: 30th Celebration Tech Sticker Collection - Alolan Exeggutor",
    "price": "?",
    "in_stock": false,
    "preorder": false
   },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-ditto-premium-collection": {
-   "name": "Pokemon TCG: 30th Celebration Ditto Premium Collection",
+  "https://pokemania.ro/prismatic-evolutions/pokemon-tcg-scarlet-violet-prismatic-evolutions-super-premium-collection": {
+   "name": "Pokémon TCG: Scarlet & Violet—Prismatic Evolutions Super-Premium Collection ✨🌈",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6210,6 +6234,12 @@
   },
   "https://pokemania.ro/temporal-forces/cutie-pokemon-tcg-scarlet-violet-5-temporal-forces-booster-display-box-36-packs": {
    "name": "Cutie Pokémon TCG: Scarlet & Violet 5 Temporal Forces Booster Display Box (36 Packs)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-ditto-premium-collection": {
+   "name": "Pokemon TCG: 30th Celebration Ditto Premium Collection",
    "price": "?",
    "in_stock": false,
    "preorder": false
