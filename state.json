@@ -5,12 +5,6 @@
    "price": "?",
    "in_stock": true,
    "preorder": false
-  },
-  "https://smyk.ro/ro/ro/p/pokmon-tcg-poke-ball-tin-joc-de-carti-intr-o-cutie-de-tabla-extensie-i8170488": {
-   "name": "Pokémon TCG: Poke Ball Tin, joc de carti intr-o cutie de tabla, extensie 84,74 Lei 110,99 Lei -24% Cel mai mic pret din ultimele 30 de zile: 84,74 Lei",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
   }
  },
  "Bebe Tei": {
@@ -44,16 +38,16 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://comenzi.bebetei.ro/jocuri-si-jucarii/jocuri/jocuri-de-societate/set-carti-de-joc-pokemon-tcg-30th-celebration-tech-sticker-collection-diverse-modele-6-ani-pokemon-tcg-p483595": {
-   "name": "Set carti de joc Pokemon TCG 30th Celebration Tech...",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://comenzi.bebetei.ro/jocuri-si-jucarii/jocuri/jocuri-de-societate/fall-tin-26q-diverse-modele-6-ani-1-buc-pokemon-tcg-p479860": {
    "name": "Fall Tin 26Q, Diverse modele, 6 ani+, 1 buc, Pokemon...",
    "price": "?",
    "in_stock": true,
+   "preorder": false
+  },
+  "https://comenzi.bebetei.ro/jocuri-si-jucarii/jocuri/jocuri-de-societate/set-carti-de-joc-pokemon-tcg-30th-celebration-tech-sticker-collection-diverse-modele-6-ani-pokemon-tcg-p483595": {
+   "name": "Set carti de joc Pokemon TCG 30th Celebration Tech...",
+   "price": "?",
+   "in_stock": false,
    "preorder": false
   },
   "https://comenzi.bebetei.ro/jocuri-si-jucarii/jocuri/jocuri-de-societate/30th-battle-deck-diverse-modele-1-buc-pokemon-tcg-p481772": {
@@ -967,7 +961,7 @@
   "https://redgoblin.ro/products/set-de-joaca-pokemon-battle-disc-showdown-pikachu-larvitar": {
    "name": "Set de joaca Pokemon - Battle Disc Showdown, Pikachu & Larvitar",
    "price": "179.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-de-joaca-pokemon-battle-disc-showdown-eevee-ralts": {
@@ -1075,7 +1069,7 @@
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-30th-binder-collection": {
    "name": "Pokemon TCG - 30th Binder Collection",
    "price": "339.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-first-partner-booster-collection-03": {
@@ -5074,12 +5068,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-sleeved-booster": {
-   "name": "Pokémon TCG: Mega Evolution—Chaos Rising Sleeved Booster",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/unova-white-flare-black-bolt/pachet-pokemon-tcg-white-flare-booster-pack-jp-scarlet-violet-sv11w-japoneza": {
    "name": "Pachet Pokémon TCG White Flare Booster Pack (JP) - Scarlet & Violet SV11W (Japoneză)",
    "price": "?",
@@ -5308,6 +5296,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/pokemon-25th-anniversary/pokemon-tcg-25th-anniversary-golden-box-japanese-sealed": {
+   "name": "Pokémon TCG: 25th Anniversary Golden Box (Japanese Sealed)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5356,12 +5350,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/pokemon-25th-anniversary/pokemon-tcg-25th-anniversary-golden-box-japanese-sealed": {
-   "name": "Pokémon TCG: 25th Anniversary Golden Box (Japanese Sealed)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/evolutions/pokemon-xy-evolutions-4-booster-packs-en-complete-art-set": {
    "name": "Pokémon XY Evolutions - 4 Booster Packs (EN) Complete Art Set",
    "price": "?",
@@ -5388,12 +5376,6 @@
   },
   "https://pokemania.ro/boxed-sets/pokemon-tcg-special-box-pokemon-center-fukuoka-japoneza": {
    "name": "Pokémon TCG Special Box Pokémon Center Fukuoka (japoneză)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/mega-evolution/pokemon-deck-crafter-s-collection-meowth-ex-2026-pokemon-tcg": {
-   "name": "Pokemon Deck Crafter's Collection, Meowth ex, 2026 Pokemon TCG",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5466,12 +5448,6 @@
   },
   "https://pokemania.ro/sun-moon/pokemon-tcg-detective-pikachu-charizard-gx-case-file": {
    "name": "Pokémon TCG: Detective Pikachu — Charizard-GX Case File",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/celebrations/pokemon-tcg-celebrations-ultra-premium-collection-25th-anniversary": {
-   "name": "Pokémon TCG: Celebrations Ultra-Premium Collection (25th Anniversary)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5706,6 +5682,24 @@
   },
   "https://pokemania.ro/phantasmal-flames/pokemon-tcg-spring-charizard-ex-tin-26q1": {
    "name": "Pokemon TCG: Spring Charizard ex Tin 26Q1",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/heat-wave-arena-sv9a-jp/pachet-booster-pokemon-tcg-heat-wave-arena-jp-sv9a-japoneza-5-carti": {
+   "name": "Pachet Booster Pokémon TCG Heat Wave Arena JP (SV9a Japoneză - 5 Cărți)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-black-bolt-elite-trainer-box": {
+   "name": "Pokémon TCG: Scarlet & Violet - Black Bolt Elite Trainer Box ⚡",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle": {
+   "name": "Pokémon TCG: Mega Evolution-Ascended Heroes Booster Bundle",
    "price": "?",
    "in_stock": false,
    "preorder": false
