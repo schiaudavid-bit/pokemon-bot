@@ -697,13 +697,13 @@
   "https://redgoblin.ro/products/pokemon-tcg-30th-tech-sticker-collection-lucario": {
    "name": "Pokemon TCG - 30th Tech Sticker Collection - Lucario",
    "price": "119.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-30th-tech-sticker-collection-alolan-exeggutor": {
    "name": "Pokemon TCG - 30th Tech Sticker Collection - Alolan Exeggutor",
    "price": "119.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-30th-ultra-premium-collection-night": {
@@ -988,6 +988,12 @@
    "in_stock": false,
    "preorder": false
   },
+  "https://redgoblin.ro/products/pokemon-tcg-delta-reign-checklane-blister": {
+   "name": "Pokemon TCG - Delta Reign Checklane Blister",
+   "price": "39.00 lei",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-booster-display": {
    "name": "Pokemon TCG - Delta Reign Booster Display",
    "price": "1059.00 lei",
@@ -997,7 +1003,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-booster-bundle": {
    "name": "Pokemon TCG - Delta Reign Booster Bundle",
    "price": "193.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-30th-ex-tin-sylveon": {
@@ -1069,12 +1075,6 @@
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-30th-binder-collection": {
    "name": "Pokemon TCG - 30th Binder Collection",
    "price": "339.00 lei",
-   "in_stock": true,
-   "preorder": true
-  },
-  "https://redgoblin.ro/products/precomanda-pokemon-tcg-first-partner-booster-collection-03": {
-   "name": "Pokemon TCG - First Partner Booster Collection 03",
-   "price": "169.00 lei",
    "in_stock": false,
    "preorder": true
   },
@@ -1132,35 +1132,35 @@
    "in_stock": false,
    "preorder": false
   },
+  "https://redgoblin.ro/products/pokemon-tcg-first-partner-illustration-collection-series-2": {
+   "name": "Pokemon TCG - First Partner Illustration Collection - Series 2",
+   "price": "139.00 lei",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-me05-pitch-black-elite-trainer-box": {
    "name": "Pokemon TCG - ME05 - Pitch Black - Elite Trainer Box",
-   "price": "349.00 lei",
+   "price": "339.00 lei",
    "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/pokemon-tcg-me05-pitch-black-booster-display": {
    "name": "Pokemon TCG - ME05 - Pitch Black - Booster Display",
-   "price": "1089.00 lei",
+   "price": "1099.00 lei",
    "in_stock": false,
    "preorder": false
-  },
-  "https://redgoblin.ro/products/precomanda-pokemon-tcg-me05-pitch-black-booster-bundle": {
-   "name": "Pokemon TCG - ME05 - Pitch Black - Booster Bundle",
-   "price": "189.00 lei",
-   "in_stock": false,
-   "preorder": true
   },
   "https://redgoblin.ro/products/pokemon-tcg-me05-pitch-black-3-blister-booster": {
    "name": "Pokemon TCG - ME05 - Pitch Black - 3 Blister Booster",
-   "price": "99.00 lei",
+   "price": "103.00 lei",
    "in_stock": false,
    "preorder": false
   },
-  "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-greninja-ex-premium-collection": {
-   "name": "Precomanda Pokemon TCG - Mega Greninja ex Premium Collection",
-   "price": "289.00 lei",
+  "https://redgoblin.ro/products/pokemon-tcg-mega-greninja-ex-premium-collection": {
+   "name": "Pokemon TCG - Mega Greninja ex Premium Collection",
+   "price": "299.00 lei",
    "in_stock": false,
-   "preorder": true
+   "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-chaos-rising-3-pack-blister": {
    "name": "Pokemon TCG - Chaos Rising 3-pack Blister",
@@ -1204,24 +1204,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://redgoblin.ro/products/pokemon-tcg-mega-evolution-ascended-heroes-ex-box-mega-feraligatr": {
-   "name": "Pokemon TCG - Mega Evolution - Ascended Heroes ex Box - Mega Feraligatr",
-   "price": "169.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-mega-evolution-ascended-heroes-ex-box-mega-emboar": {
-   "name": "Pokemon TCG - Mega Evolution - Ascended Heroes ex Box - Mega Emboar",
-   "price": "169.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-mega-evolution-ascended-heroes-ex-box-mega-meganium": {
-   "name": "Pokemon TCG - Mega Evolution - Ascended Heroes ex Box - Mega Meganium",
-   "price": "169.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://redgoblin.ro/products/set-2-pahare-pokemon-espeon-umbreon": {
    "name": "Set 2 Pahare Pokemon - Espeon & Umbreon",
    "price": "99.00 lei",
@@ -1260,7 +1242,7 @@
   },
   "https://redgoblin.ro/products/pokemon-tcg-mega-evolution-perfect-order-booster-pack": {
    "name": "Pokemon TCG - Mega Evolution - Perfect Order Booster Pack",
-   "price": "29.00 lei",
+   "price": "32.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -1302,37 +1284,37 @@
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box": {
    "name": "Pokemon TCG - Mega Evolution - Perfect Order Elite Trainer Box",
-   "price": "359.00 lei",
+   "price": "339.00 lei",
    "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-perfect-order-booster-display-box": {
    "name": "Pokemon TCG - Mega Evolution - Perfect Order Booster Display Box",
-   "price": "999.00 lei",
+   "price": "1099.00 lei",
    "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-first-partner-illustration-collection-series-1": {
    "name": "Pokemon TCG - First Partner Illustration Collection - Series 1",
-   "price": "129.00 lei",
+   "price": "139.00 lei",
    "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-ascended-heroes-first-partners-deluxe-pin-collection": {
    "name": "Pokemon TCG - Mega Evolution - Ascended Heroes First Partners Deluxe Pin Collection",
-   "price": "199.00 lei",
+   "price": "229.00 lei",
    "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection-mega-lucario": {
    "name": "Pokemon TCG - Mega Evolution - Ascended Heroes Premium Poster Collection - Mega Lucario",
-   "price": "369.00 lei",
+   "price": "379.00 lei",
    "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection-mega-gardevoir": {
    "name": "Pokemon TCG - Mega Evolution - Ascended Heroes Premium Poster Collection - Mega Gardevoir",
-   "price": "369.00 lei",
+   "price": "379.00 lei",
    "in_stock": false,
    "preorder": true
   },
@@ -1380,25 +1362,13 @@
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-chaos-rising-boosters-display": {
    "name": "Pokemon TCG - Chaos Rising Boosters Display",
-   "price": "1149.00 lei",
-   "in_stock": false,
-   "preorder": true
-  },
-  "https://redgoblin.ro/products/precomanda-pokemon-tcg-chaos-rising-booster-bundle": {
-   "name": "Pokemon TCG - Chaos Rising Booster Bundle",
-   "price": "209.00 lei",
+   "price": "1099.00 lei",
    "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-chaos-rising-elite-trainer-box": {
    "name": "Pokemon TCG - Chaos Rising Elite Trainer Box",
-   "price": "389.00 lei",
-   "in_stock": false,
-   "preorder": true
-  },
-  "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-booster-bundle": {
-   "name": "Pokemon TCG - Mega Evolution - Booster Bundle",
-   "price": "189.00 lei",
+   "price": "339.00 lei",
    "in_stock": false,
    "preorder": true
   },
@@ -1423,18 +1393,6 @@
   "https://redgoblin.ro/products/casti-wireless-pentru-copii-bt-otl-pokemon-pikachu": {
    "name": "Casti Wireless pentru Copii BT OTL - Pokemon Pikachu",
    "price": "173.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-ascended-heroes-tech-sticker-collection-gastly": {
-   "name": "Pokemon TCG - Ascended Heroes Tech Sticker Collection - Gastly",
-   "price": "129.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-ascended-heroes-tech-sticker-collection-charmander": {
-   "name": "Pokemon TCG - Ascended Heroes Tech Sticker Collection - Charmander",
-   "price": "129.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -1518,7 +1476,7 @@
   },
   "https://redgoblin.ro/products/pokemon-tcg-ascended-heroes-elite-trainer-box": {
    "name": "Pokemon TCG - Ascended Heroes Elite Trainer Box",
-   "price": "359.00 lei",
+   "price": "409.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -1536,7 +1494,7 @@
   },
   "https://redgoblin.ro/products/pokemon-tcg-pokemon-day-2026-collection": {
    "name": "Pokemon TCG - Pokemon Day 2026 Collection",
-   "price": "129.00 lei",
+   "price": "139.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -1584,19 +1542,7 @@
   },
   "https://redgoblin.ro/products/pokemon-tcg-phantasmal-flames-booster-pack": {
    "name": "Pokemon TCG - Phantasmal Flames Booster Pack",
-   "price": "31.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-phantasmal-flames-3-pack-blister-weavile": {
-   "name": "Pokemon TCG - Phantasmal Flames 3-Pack Blister - Weavile",
-   "price": "99.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-phantasmal-flames-3-pack-blister-sneasel": {
-   "name": "Pokemon TCG - Phantasmal Flames 3-Pack Blister - Sneasel",
-   "price": "99.00 lei",
+   "price": "32.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -1722,7 +1668,7 @@
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-november-2025-expansion-elite-trainer-box": {
    "name": "Pokemon TCG - Phantasmal Flames Elite Trainer Box",
-   "price": "359.00 lei",
+   "price": "409.00 lei",
    "in_stock": false,
    "preorder": true
   },
@@ -1734,7 +1680,7 @@
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-november-2025-expansion-36ct-display": {
    "name": "Pokemon TCG - Phantasmal Flames Booster Display",
-   "price": "1099.00 lei",
+   "price": "1199.00 lei",
    "in_stock": false,
    "preorder": true
   },
@@ -1848,7 +1794,7 @@
   },
   "https://redgoblin.ro/products/pokemon-tcg-sv-destined-rivals-booster-pack": {
    "name": "Pokemon TCG - SV Destined Rivals - Booster Pack",
-   "price": "29.00 lei",
+   "price": "32.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -2094,7 +2040,7 @@
   },
   "https://redgoblin.ro/products/pokemon-tcg-sv09-journey-together-booster-pack": {
    "name": "Pokemon TCG - SV09 Journey Together - Booster Pack",
-   "price": "29.00 lei",
+   "price": "32.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -2118,13 +2064,13 @@
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-sv-destined-rivals-booster-display": {
    "name": "Pokemon TCG - SV Destined Rivals - Booster Display",
-   "price": "1059.00 lei",
+   "price": "1199.00 lei",
    "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/pokemon-tcg-sv-destined-rivals-elite-trainer-box": {
    "name": "Pokemon TCG - SV Destined Rivals - Elite Trainer Box",
-   "price": "559.00 lei",
+   "price": "409.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -2382,7 +2328,7 @@
   },
   "https://redgoblin.ro/products/pokemon-tcg-sv09-journey-together-booster-display": {
    "name": "Pokemon TCG - SV09 Journey Together - Booster Display",
-   "price": "999.00 lei",
+   "price": "1099.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -3891,6 +3837,12 @@
    "price": "49.00 lei",
    "in_stock": false,
    "preorder": false
+  },
+  "https://redgoblin.ro/products/set-3-figurine-evolution-pokemon-pichu-pikachu-raichu": {
+   "name": "Set 3 Figurine Evolution Pokemon Pichu, Pikachu & Raichu",
+   "price": "159.00 lei",
+   "in_stock": false,
+   "preorder": false
   }
  },
  "TCG Arena": {
@@ -5086,12 +5038,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/pitch-black/pokemon-tcg-mega-evolution-pitch-black-booster-display-box-36-packs": {
-   "name": "Pokémon TCG: Mega Evolution—Pitch Black Booster Display Box (36 Packs)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/obsidian-flames/pokemon-scarlet-violet-3-obsidian-flames-1-booster-pack-factory-sealed": {
    "name": "Pokémon Scarlet & Violet 3 Obsidian Flames - 1 Booster Pack Factory Sealed",
    "price": "?",
@@ -5134,6 +5080,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-bundle": {
+   "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Bundle",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/pitch-black/pokemon-tcg-mega-evolution-pitch-black-booster-pack-10-cards": {
    "name": "Pokémon TCG: Mega Evolution—Pitch Black Booster Pack (10 Cards)",
    "price": "?",
@@ -5160,12 +5112,6 @@
   },
   "https://pokemania.ro/heat-wave-arena-sv9a-jp/pachet-promotional-japonez-comemorativ-pokemon-tcg-illustration-contest-2024-jp-3-carti": {
    "name": "Pachet Promoțional Japonez Comemorativ Pokémon TCG Illustration Contest 2024 JP - 3 Carti",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-display-box-36-pachete": {
-   "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Display Box (36 pachete)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5206,12 +5152,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/perfect-order/pokemon-tcg-mega-evolution-perfect-order-booster-display-box-36-pachete": {
-   "name": "Pokémon TCG: Mega Evolution-Perfect Order Booster Display Box (36 pachete)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/mega-evolution/pokemon-tcg-october-poke-ball-tin-asortiment": {
    "name": "Pokémon TCG: October Poke Ball Tin (asortiment)",
    "price": "?",
@@ -5226,6 +5166,12 @@
   },
   "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-dream-ex-high-class-booster-box-m2a-japoneza-10-carti": {
    "name": "Pokémon TCG: Mega Dream ex High-Class Booster Box (M2a) japoneză - 10 cărți",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/mega-evolution/pokemon-tcg-pokemon-tcg-mega-zygarde-ex-premium-collection": {
+   "name": "Pokémon TCG: Pokémon TCG: Mega Zygarde ex Premium Collection",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5302,6 +5248,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
+   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5346,12 +5298,6 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
-   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5703,6 +5649,12 @@
    "price": "?",
    "in_stock": false,
    "preorder": false
+  },
+  "https://pokemania.ro/phantasmal-flames/pokemon-tcg-mega-evolution-phantasmal-flames-elite-trainer-box": {
+   "name": "Pokémon TCG: Mega Evolution - Phantasmal Flames - Elite Trainer Box",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
   }
  },
  "Pokemania Precomenzi": {
@@ -5808,12 +5760,6 @@
    "in_stock": true,
    "preorder": true
   },
-  "https://pokemania.ro/pitch-black/pokemon-tcg-mega-evolution-pitch-black-booster-display-box-36-packs": {
-   "name": "Pokémon TCG: Mega Evolution—Pitch Black Booster Display Box (36 Packs)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": true
-  },
   "https://pokemania.ro/phantasmal-flames/cutie-display-booster-pokemon-tcg-phantasmal-flames-booster-display-box-36-packs": {
    "name": "Cutie Display Booster Pokémon TCG Phantasmal Flames Booster Display Box (36 Packs)",
    "price": "?",
@@ -5826,14 +5772,14 @@
    "in_stock": true,
    "preorder": true
   },
-  "https://pokemania.ro/pitch-black/pokemon-tcg-mega-evolution-pitch-black-booster-pack-10-cards": {
-   "name": "Pokémon TCG: Mega Evolution—Pitch Black Booster Pack (10 Cards)",
+  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-bundle": {
+   "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Bundle",
    "price": "?",
    "in_stock": true,
    "preorder": true
   },
-  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-display-box-36-pachete": {
-   "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Display Box (36 pachete)",
+  "https://pokemania.ro/pitch-black/pokemon-tcg-mega-evolution-pitch-black-booster-pack-10-cards": {
+   "name": "Pokémon TCG: Mega Evolution—Pitch Black Booster Pack (10 Cards)",
    "price": "?",
    "in_stock": true,
    "preorder": true
@@ -5844,14 +5790,14 @@
    "in_stock": true,
    "preorder": true
   },
-  "https://pokemania.ro/perfect-order/pokemon-tcg-mega-evolution-perfect-order-booster-display-box-36-pachete": {
-   "name": "Pokémon TCG: Mega Evolution-Perfect Order Booster Display Box (36 pachete)",
+  "https://pokemania.ro/mega-evolution/pokemon-tcg-october-poke-ball-tin-asortiment": {
+   "name": "Pokémon TCG: October Poke Ball Tin (asortiment)",
    "price": "?",
    "in_stock": true,
    "preorder": true
   },
-  "https://pokemania.ro/mega-evolution/pokemon-tcg-october-poke-ball-tin-asortiment": {
-   "name": "Pokémon TCG: October Poke Ball Tin (asortiment)",
+  "https://pokemania.ro/mega-evolution/pokemon-tcg-pokemon-tcg-mega-zygarde-ex-premium-collection": {
+   "name": "Pokémon TCG: Pokémon TCG: Mega Zygarde ex Premium Collection",
    "price": "?",
    "in_stock": true,
    "preorder": true
@@ -5934,6 +5880,12 @@
    "in_stock": false,
    "preorder": true
   },
+  "https://pokemania.ro/pitch-black/pokemon-tcg-mega-evolution-pitch-black-booster-display-box-36-packs": {
+   "name": "Pokémon TCG: Mega Evolution—Pitch Black Booster Display Box (36 Packs)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": true
+  },
   "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-elite-trainer-box": {
    "name": "Pokémon TCG: Mega Evolution—Chaos Rising Elite Trainer Box",
    "price": "?",
@@ -5942,12 +5894,6 @@
   },
   "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-ascended-heroes-first-partners-deluxe-pin-collection": {
    "name": "Pokémon TCG: Ascended Heroes First Partners Deluxe Pin Collection",
-   "price": "?",
-   "in_stock": false,
-   "preorder": true
-  },
-  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-bundle": {
-   "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Bundle",
    "price": "?",
    "in_stock": false,
    "preorder": true
@@ -6036,6 +5982,12 @@
    "in_stock": false,
    "preorder": true
   },
+  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-display-box-36-pachete": {
+   "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Display Box (36 pachete)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": true
+  },
   "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-booster-pack-single": {
    "name": "Pokemon TCG: Mega Evolution - Delta Reign Booster Pack (Single)",
    "price": "?",
@@ -6108,6 +6060,12 @@
    "in_stock": false,
    "preorder": true
   },
+  "https://pokemania.ro/perfect-order/pokemon-tcg-mega-evolution-perfect-order-booster-display-box-36-pachete": {
+   "name": "Pokémon TCG: Mega Evolution-Perfect Order Booster Display Box (36 pachete)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": true
+  },
   "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-checklane-blister-spritzee": {
    "name": "Pokémon TCG: Mega Evolution - Delta Reign Checklane Blister (Spritzee)",
    "price": "?",
@@ -6116,12 +6074,6 @@
   },
   "https://pokemania.ro/perfect-order/pokemon-tcg-mega-evolution-perfect-order-3-pack-blister-chikorita": {
    "name": "Pokémon TCG: Mega Evolution - Perfect Order - 3-Pack Blister -Chikorita",
-   "price": "?",
-   "in_stock": false,
-   "preorder": true
-  },
-  "https://pokemania.ro/mega-evolution/pokemon-tcg-pokemon-tcg-mega-zygarde-ex-premium-collection": {
-   "name": "Pokémon TCG: Pokémon TCG: Mega Zygarde ex Premium Collection",
    "price": "?",
    "in_stock": false,
    "preorder": true
