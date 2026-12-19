@@ -1303,7 +1303,7 @@
   "https://redgoblin.ro/products/cana-pokemon-320-ml-pokemon-cafe": {
    "name": "Cana Pokemon - 320 ml - Pokemon cafe",
    "price": "63.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/cana-heat-change-pokemon-460-ml-gotta-catch-em-all": {
@@ -4900,12 +4900,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box": {
-   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Elite Trainer Box",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/mega-evolution/joc-de-carti-pokemon-pachet-booster-mega-brave-mega-lucario-m1l-japoneza-5-carti": {
    "name": "Joc de Cărți Pokémon - Pachet Booster Mega Brave: Mega Lucario (M1L Japoneză) - 5 Cărți",
    "price": "?",
@@ -5550,6 +5544,12 @@
   },
   "https://pokemania.ro/battle-partners-sv9-kr/pachet-pokemon-tcg-scarlet-violet-battle-partners-sv9-kr-booster-pack-coreeana": {
    "name": "Pachet Pokémon TCG: Scarlet & Violet - Battle Partners SV9 KR Booster Pack (Coreeană)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box": {
+   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Elite Trainer Box",
    "price": "?",
    "in_stock": false,
    "preorder": false
