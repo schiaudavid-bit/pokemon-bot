@@ -124,12 +124,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://krit.ro/en/produs/pokemon-jp-abyss-eye-booster-box": {
-   "name": "− 10 % Pokemon JP - Abyss Eye - Booster Box 539.10 lei 599.00 lei",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://krit.ro/en/produs/pokemon-tcg-mega-evolutions-nihil-zero-m3-booster-display-30-packs-jp": {
    "name": "− 10 % Pokémon TCG Mega Evolutions Nihil Zero M3 Booster Display (30 Packs) (JP) 539.10 lei 599.00 lei",
    "price": "?",
@@ -216,6 +210,12 @@
   },
   "https://krit.ro/en/produs/pokemon-tcg-prismatic-evolutions-super-premium-collection": {
    "name": "Pokémon TCG: Prismatic Evolutions - Super-Premium Collection 699.00 lei",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://krit.ro/en/produs/pokemon-tcg-30th-celebration-ditto-premium-collection": {
+   "name": "Pokemon TCG: 30th Celebration - Ditto Premium Collection 269.99 lei",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -703,12 +703,6 @@
   "https://redgoblin.ro/products/pokemon-tcg-30th-tech-sticker-collection-alolan-exeggutor": {
    "name": "Pokemon TCG - 30th Tech Sticker Collection - Alolan Exeggutor",
    "price": "119.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-30th-ultra-premium-collection-night": {
-   "name": "Pokemon TCG - 30th Ultra-Premium Collection - Night",
-   "price": "1699.00 lei",
    "in_stock": false,
    "preorder": false
   },
@@ -4900,12 +4894,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box": {
-   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Elite Trainer Box",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/mega-evolution/joc-de-carti-pokemon-pachet-booster-mega-brave-mega-lucario-m1l-japoneza-5-carti": {
    "name": "Joc de Cărți Pokémon - Pachet Booster Mega Brave: Mega Lucario (M1L Japoneză) - 5 Cărți",
    "price": "?",
@@ -4974,12 +4962,6 @@
   },
   "https://pokemania.ro/prismatic-evolutions/set-pokemon-tcg-scarlet-violet-8-5-prismatic-evolutions-elite-trainer-box": {
    "name": "Set Pokémon TCG Scarlet & Violet 8.5 Prismatic Evolutions Elite Trainer Box",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/pitch-black/pokemon-tcg-mega-evolution-pitch-black-booster-display-box-36-packs": {
-   "name": "Pokémon TCG: Mega Evolution—Pitch Black Booster Display Box (36 Packs)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5058,12 +5040,6 @@
   },
   "https://pokemania.ro/heat-wave-arena-sv9a-jp/pachet-promotional-japonez-comemorativ-pokemon-tcg-illustration-contest-2024-jp-3-carti": {
    "name": "Pachet Promoțional Japonez Comemorativ Pokémon TCG Illustration Contest 2024 JP - 3 Carti",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-display-box-36-pachete": {
-   "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Display Box (36 pachete)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5200,6 +5176,18 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-6-editie-japoneza": {
+   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 6 (Ediție japoneză)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
+   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5244,18 +5232,6 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-6-editie-japoneza": {
-   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 6 (Ediție japoneză)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
-   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5548,6 +5524,12 @@
    "in_stock": false,
    "preorder": false
   },
+  "https://pokemania.ro/ascended-heroes-2/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box": {
+   "name": "Pokémon TCG: Mega Evolution - Ascended Heroes Elite Trainer Box",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://pokemania.ro/battle-partners-sv9-kr/pachet-pokemon-tcg-scarlet-violet-battle-partners-sv9-kr-booster-pack-coreeana": {
    "name": "Pachet Pokémon TCG: Scarlet & Violet - Battle Partners SV9 KR Booster Pack (Coreeană)",
    "price": "?",
@@ -5592,6 +5574,18 @@
   },
   "https://pokemania.ro/prismatic-evolutions/set-pokemon-tcg-prismatic-evolutions-booster-display-bundle-6-pack": {
    "name": "Set Pokémon TCG Prismatic Evolutions Booster Display Bundle (6 Pack)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-white-flare-elite-trainer-box": {
+   "name": "Pokémon TCG: Scarlet & Violet - White Flare Elite Trainer Box 🔥",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/arena-of-heat-wave-sv9a-ho-oh-kr/pachet-pokemon-tcg-scarlet-violet-arena-of-heat-wave-ho-oh-sv9a-booster-pack-coreeana": {
+   "name": "Pachet Pokémon TCG: Scarlet & Violet - Arena of Heat Wave Ho-Oh SV9A Booster Pack (Coreeană)",
    "price": "?",
    "in_stock": false,
    "preorder": false
