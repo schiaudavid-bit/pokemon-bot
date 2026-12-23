@@ -841,7 +841,7 @@
   "https://redgoblin.ro/products/set-3-mini-figurine-articulate-pokemon-pikachu-galarian-ponyta-gible": {
    "name": "Set 3 Mini Figurine Articulate Pokemon - Pikachu, Galarian Ponyta, Gible",
    "price": "83.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-2-mini-figurine-pokemon-battle-ready-charmander-lotad": {
@@ -871,7 +871,7 @@
   "https://redgoblin.ro/products/set-2-figurine-pokemon-clip-n-go-tandemaus-friend-ball": {
    "name": "Set 2 Figurine Pokemon - Clip n Go, Tandemaus + Friend Ball",
    "price": "63.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-2-figurine-pokemon-clip-n-go-minccino-repeat-ball": {
@@ -1741,7 +1741,7 @@
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-november-2025-expansion-36ct-display": {
    "name": "Pokemon TCG - Phantasmal Flames Booster Display",
    "price": "1199.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-november-figure-box-mega-lucario-ex": {
@@ -3637,7 +3637,7 @@
   "https://redgoblin.ro/products/set-2-mini-figurine-pokemon-pawniard-roselia": {
    "name": "Set 2 Mini Figurine Pokemon - Pawniard & Roselia",
    "price": "49.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-2-mini-figurine-pokemon-goomy-pikachu-11": {
@@ -5050,12 +5050,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/prismatic-evolutions/set-pokemon-tcg-scarlet-violet-8-5-prismatic-evolutions-elite-trainer-box": {
-   "name": "Set Pokémon TCG Scarlet & Violet 8.5 Prismatic Evolutions Elite Trainer Box",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/phantasmal-flames/cutie-display-booster-pokemon-tcg-phantasmal-flames-booster-display-box-36-packs": {
    "name": "Cutie Display Booster Pokémon TCG Phantasmal Flames Booster Display Box (36 Packs)",
    "price": "?",
@@ -5284,6 +5278,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
+   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5328,12 +5328,6 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
-   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5682,6 +5676,12 @@
   },
   "https://pokemania.ro/prismatic-evolutions/set-pokemon-tcg-prismatic-evolutions-booster-display-bundle-6-pack": {
    "name": "Set Pokémon TCG Prismatic Evolutions Booster Display Bundle (6 Pack)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-white-flare-elite-trainer-box": {
+   "name": "Pokémon TCG: Scarlet & Violet - White Flare Elite Trainer Box 🔥",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -6188,6 +6188,24 @@
   }
  },
  "TCG Shop": {
+  "https://www.tcg-shop.ro/products/pokemon-pokeball-tin-q4-2024-aleator": {
+   "name": "Pokemon Pokeball Tin Q4 2024 - Aleator",
+   "price": "110 RON",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-day-2026-collection-30th-anniversary": {
+   "name": "Pokémon Day 2026 Collection (30th Anniversary)",
+   "price": "120 RON",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-scarlet-violet-journey-together-booster-box-36-pachete": {
+   "name": "Pokémon Scarlet & Violet - Journey Together Booster Box (36 pachete)",
+   "price": "1080 RON",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://www.tcg-shop.ro/products/pokemon-mega-aura-seeker-m7-booster-box-30-pachete-editie-japoneza": {
    "name": "Pokémon Mega: Aura Seeker M7 Booster Box (30 pachete) - Editie Japoneza",
    "price": "599 RON",
@@ -6224,6 +6242,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://www.tcg-shop.ro/products/pokemon-first-partner-illustration-collection-seria-3-25q3": {
+   "name": "Pokemon First Partner Illustration Collection - Seria 3 (25Q3)",
+   "price": "110 RON",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://www.tcg-shop.ro/products/pokemon-chasing-glory-together-csv10-slim-booster-box-editie-chineza": {
    "name": "Pokemon Chasing Glory Together (CSV10) Slim Booster Box - Editie Chineza",
    "price": "249 RON",
@@ -6236,86 +6260,62 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-nihil-zero-m3-booster-box-editie-japoneza": {
-   "name": "Pokemon Nihil Zero M3 Booster Box - Editie Japoneza",
-   "price": "365 RON",
+  "https://www.tcg-shop.ro/products/pokemon-ascended-heroes-mega-charizard-x-ex-tin": {
+   "name": "Pokemon Ascended Heroes - Mega Charizard X ex Tin",
+   "price": "125 RON",
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-mega-brave-m1l-booster-box-editie-japoneza": {
-   "name": "Pokemon Mega Brave M1L Booster Box - Editie Japoneza",
-   "price": "399 RON",
+  "https://www.tcg-shop.ro/products/pokemon-ascended-heroes-mega-charizard-y-ex-tin": {
+   "name": "Pokemon Ascended Heroes - Mega Charizard Y ex Tin",
+   "price": "125 RON",
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-mega-symphonia-m1s-booster-box-editie-japoneza": {
-   "name": "Pokemon Mega Symphonia M1S Booster Box - Editie Japoneza",
-   "price": "399 RON",
+  "https://www.tcg-shop.ro/products/pokemon-first-partner-illustration-collection-seria-1": {
+   "name": "Pokemon First Partner Illustration Collection - Seria 1",
+   "price": "130 RON",
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-ninja-spinner-m4-booster-box-editie-japoneza": {
-   "name": "Pokemon Ninja Spinner M4 Booster Box - Editie Japoneza",
-   "price": "399 RON",
+  "https://www.tcg-shop.ro/products/pokemon-ascended-heroes-ex-box-mega-feraligatr": {
+   "name": "Pokémon Ascended Heroes ex Box - Mega Feraligatr",
+   "price": "170 RON",
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-abyss-eye-m5-booster-box-editie-japoneza": {
-   "name": "Pokemon Abyss Eye M5 Booster Box - Editie Japoneza",
-   "price": "399 RON",
+  "https://www.tcg-shop.ro/products/pokemon-ascended-heroes-ex-box-mega-emboar": {
+   "name": "Pokémon Ascended Heroes ex Box - Mega Emboar",
+   "price": "170 RON",
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-delta-reign-3-pack-blister": {
-   "name": "Pokemon Delta Reign 3-Pack Blister",
-   "price": "85 RON",
+  "https://www.tcg-shop.ro/products/pokemon-ascended-heroes-ex-box-collection-meganium": {
+   "name": "Pokemon Ascended Heroes Ex Box Collection - Meganium",
+   "price": "170 RON",
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-delta-reign-booster-box-display": {
-   "name": "Pokemon Delta Reign - Booster Box Display",
-   "price": "990 RON",
+  "https://www.tcg-shop.ro/products/pokemon-mega-evolution-ascended-heroes-tech-sticker-collection-gastly": {
+   "name": "Pokémon Mega Evolution – Ascended Heroes Tech Sticker Collection - Gastly",
+   "price": "135 RON",
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-csv95-terastal-gathering-sylveon-gift-box-editie-chineza": {
-   "name": "Pokemon CSV9.5 Terastal Gathering Sylveon Gift Box - Editie Chineza",
-   "price": "780 RON",
+  "https://www.tcg-shop.ro/products/pokemon-mega-evolution-ascended-heroes-tech-sticker-collection-charmander": {
+   "name": "Pokémon Mega Evolution – Ascended Heroes Tech Sticker Collection - Charmander",
+   "price": "135 RON",
    "in_stock": false,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-csv95-terastal-gathering-flareon-gift-box-editie-chineza": {
-   "name": "Pokemon CSV9.5 Terastal Gathering Flareon Gift Box - Editie Chineza",
-   "price": "790 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-scarlet-violet-csv95c-terastal-gathering-editie-chineza": {
-   "name": "Pokemon Scarlet & Violet CSV9.5C: Terastal Gathering - Editie Chineza",
-   "price": "399 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-mid-autumn-festival-gift-box-2026-editie-chineza": {
-   "name": "Pokemon: Mid-Autumn Festival Gift Box 2026 - Editie Chineza",
-   "price": "185 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-30th-celebration-mini-tin": {
-   "name": "Pokemon 30th Celebration Mini Tin",
-   "price": "69.9 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-30th-celebration-booster-bundle": {
-   "name": "Pokemon 30th Celebration Booster Bundle",
-   "price": "169 RON",
+  "https://www.tcg-shop.ro/products/pokemon-mega-evolution-phantasmal-flames-3-pack-blister": {
+   "name": "Pokémon Mega Evolution - Phantasmal Flames 3-Pack Blister",
+   "price": "110 RON",
    "in_stock": false,
    "preorder": false
   },
   "https://www.tcg-shop.ro/category/pokemon?brand=the-pokemon-company": {
-   "name": "The Pokémon Company ( 85 )",
+   "name": "The Pokémon Company ( 99 )",
    "price": "?",
    "in_stock": true,
    "preorder": false
