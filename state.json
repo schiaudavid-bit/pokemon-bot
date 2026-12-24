@@ -1222,24 +1222,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://redgoblin.ro/products/pokemon-tcg-mega-evolution-ascended-heroes-ex-box-mega-feraligatr": {
-   "name": "Pokemon TCG - Mega Evolution - Ascended Heroes ex Box - Mega Feraligatr",
-   "price": "169.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-mega-evolution-ascended-heroes-ex-box-mega-emboar": {
-   "name": "Pokemon TCG - Mega Evolution - Ascended Heroes ex Box - Mega Emboar",
-   "price": "169.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://redgoblin.ro/products/pokemon-tcg-mega-evolution-ascended-heroes-ex-box-mega-meganium": {
-   "name": "Pokemon TCG - Mega Evolution - Ascended Heroes ex Box - Mega Meganium",
-   "price": "169.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://redgoblin.ro/products/set-2-pahare-pokemon-espeon-umbreon": {
    "name": "Set 2 Pahare Pokemon - Espeon & Umbreon",
    "price": "99.00 lei",
@@ -1327,7 +1309,7 @@
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box": {
    "name": "Pokemon TCG - Mega Evolution - Perfect Order Elite Trainer Box",
    "price": "339.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-perfect-order-booster-display-box": {
@@ -6272,9 +6254,21 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://www.tcg-shop.ro/products/pokemon-pitch-black-elite-trainer-box": {
+   "name": "Pokemon Pitch Black Elite Trainer Box",
+   "price": "299 RON",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://www.tcg-shop.ro/products/pokemon-collect-151-hope-coin-set-s-editie-chinezeasca": {
    "name": "Pokemon Collect 151 Hope Coin Set S - Editie Chinezeasca",
    "price": "115 RON",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-mega-evolution-chaos-rising-elite-trainer-box": {
+   "name": "Pokémon Mega Evolution - Chaos Rising Elite Trainer Box",
+   "price": "299 RON",
    "in_stock": true,
    "preorder": false
   },
@@ -6317,18 +6311,6 @@
   "https://www.tcg-shop.ro/products/pokemon-mega-evolution-ascended-heroes-tech-sticker-collection-gastly": {
    "name": "Pokémon Mega Evolution – Ascended Heroes Tech Sticker Collection - Gastly",
    "price": "135 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-mega-evolution-ascended-heroes-tech-sticker-collection-charmander": {
-   "name": "Pokémon Mega Evolution – Ascended Heroes Tech Sticker Collection - Charmander",
-   "price": "135 RON",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-mega-evolution-phantasmal-flames-3-pack-blister": {
-   "name": "Pokémon Mega Evolution - Phantasmal Flames 3-Pack Blister",
-   "price": "110 RON",
    "in_stock": false,
    "preorder": false
   },
