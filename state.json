@@ -6242,12 +6242,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-first-partner-illustration-collection-seria-3-25q3": {
-   "name": "Pokemon First Partner Illustration Collection - Seria 3 (25Q3)",
-   "price": "110 RON",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://www.tcg-shop.ro/products/pokemon-chasing-glory-together-csv10-slim-booster-box-editie-chineza": {
    "name": "Pokemon Chasing Glory Together (CSV10) Slim Booster Box - Editie Chineza",
    "price": "249 RON",
@@ -6310,6 +6304,12 @@
   },
   "https://www.tcg-shop.ro/products/pokemon-mega-evolution-ascended-heroes-tech-sticker-collection-gastly": {
    "name": "Pokémon Mega Evolution – Ascended Heroes Tech Sticker Collection - Gastly",
+   "price": "135 RON",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-mega-evolution-ascended-heroes-tech-sticker-collection-charmander": {
+   "name": "Pokémon Mega Evolution – Ascended Heroes Tech Sticker Collection - Charmander",
    "price": "135 RON",
    "in_stock": false,
    "preorder": false
