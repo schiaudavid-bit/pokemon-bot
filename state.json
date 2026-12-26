@@ -700,6 +700,18 @@
   }
  },
  "Red Goblin": {
+  "https://redgoblin.ro/products/suport-pahare-ceramica-pokemon-gengar": {
+   "name": "Suport Pahare Ceramica Pokemon - Gengar",
+   "price": "39.00 lei",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://redgoblin.ro/products/pokemon-tcg-me2-5-ascended-heroes-mega-charizard-tin": {
+   "name": "Pokemon TCG - ME2.5 - Ascended Heroes - Mega Charizard Tin",
+   "price": "149.00 lei",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://redgoblin.ro/products/pokemon-tcg-30th-tech-sticker-collection-lucario": {
    "name": "Pokemon TCG - 30th Tech Sticker Collection - Lucario",
    "price": "119.00 lei",
@@ -733,7 +745,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-30th-figure-collection-mewtwo": {
    "name": "Pokemon TCG - 30th Figure Collection - Mewtwo",
    "price": "239.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-delta-reign-build-battle": {
