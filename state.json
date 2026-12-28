@@ -1321,7 +1321,7 @@
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-perfect-order-elite-trainer-box": {
    "name": "Pokemon TCG - Mega Evolution - Perfect Order Elite Trainer Box",
    "price": "339.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": true
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-mega-evolution-perfect-order-booster-display-box": {
@@ -5152,12 +5152,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-sleeved-booster-pack": {
-   "name": "Pokémon TCG: Mega Evolution - Delta Reign Sleeved Booster Pack",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/storm-emeralda/pokemon-tcg-mega-storm-emeralda-booster-pack-m6-japanese": {
    "name": "Pokémon TCG: MEGA - Storm Emeralda Booster Pack (M6) (Japanese)",
    "price": "?",
@@ -5296,6 +5290,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
+   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5340,12 +5340,6 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
-   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5694,6 +5688,12 @@
   },
   "https://pokemania.ro/munikis-zero-jp/pokemon-tcg-mega-evolution-munikis-zero-jp-ma3-japoneza": {
    "name": "Pokémon TCG: Mega Evolution - Munikis Zero (JP) MA3 (japoneză)",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://pokemania.ro/prismatic-evolutions/set-pokemon-tcg-prismatic-evolutions-booster-display-bundle-6-pack": {
+   "name": "Set Pokémon TCG Prismatic Evolutions Booster Display Bundle (6 Pack)",
    "price": "?",
    "in_stock": false,
    "preorder": false
