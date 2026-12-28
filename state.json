@@ -142,12 +142,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://krit.ro/en/produs/pokemon-tcg-me06-delta-reign-booster": {
-   "name": "− 15 % Pokemon TCG: ME06 - Delta Reign - Booster 25.49 lei 29.99 lei",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://krit.ro/en/produs/pokemon-tcg-mega-evolution-chaos-rising-checklane-blister": {
    "name": "Pokémon TCG: Mega Evolution Chaos Rising - Checklane Blister 32.00 lei",
    "price": "?",
@@ -216,6 +210,12 @@
   },
   "https://krit.ro/en/produs/pokemon-tcg-30th-celebration-elite-trainer-box": {
    "name": "Pokemon TCG: 30th Celebration - Elite Trainer Box 459.99 lei",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://krit.ro/en/produs/pokemon-tcg-prismatic-evolutions-super-premium-collection": {
+   "name": "Pokémon TCG: Prismatic Evolutions - Super-Premium Collection 699.00 lei",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -1297,7 +1297,7 @@
   "https://redgoblin.ro/products/bol-ceramic-pokemon-600-ml-pikachu-electric-type-1": {
    "name": "Bol Ceramic Pokemon - 600 ml - Pikachu Electric Type",
    "price": "103.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/cana-pokemon-320-ml-jigglypuff-comic": {
@@ -1603,7 +1603,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-phantasmal-flames-booster-pack": {
    "name": "Pokemon TCG - Phantasmal Flames Booster Pack",
    "price": "32.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-phantasmal-flames-3-pack-blister-weavile": {
@@ -2773,7 +2773,7 @@
   "https://redgoblin.ro/products/casti-otl-pokemon-pikachu-slide-tws": {
    "name": "Casti OTL - Pokemon Pikachu Slide TWS",
    "price": "239.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/notebook-a5-pokemon-kanto-starters": {
@@ -3865,7 +3865,7 @@
   "https://redgoblin.ro/products/cutie-cadou-pokemon-pahar-mare-premium-cana-hc-notebook-pikachu": {
    "name": "Set Cadou Pokemon - Pahar Mare Premium + Cana HC + Notebook Pikachu",
    "price": "169.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-mic-dejun-pokemon-cana-bol-pikachu": {
