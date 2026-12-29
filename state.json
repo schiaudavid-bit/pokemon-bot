@@ -82,12 +82,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://krit.ro/en/produs/pokemon-tcg-30th-celebration-figure-collection-mew": {
-   "name": "Pokemon TCG: 30th Celebration - Figure Collection Mew 249.99 lei",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://krit.ro/en/produs/pokemon-tcg-mega-forces-tin-mega-zeraora-ex": {
    "name": "Pokemon TCG: Mega Forces Tin - Mega Zeraora ex 139.00 lei",
    "price": "?",
@@ -192,6 +186,12 @@
   },
   "https://krit.ro/en/produs/pokemon-tcg-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
    "name": "Pokemon TCG: 30th Celebration - Tech Sticker Collection Alolan Exeggutor 109.99 lei",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://krit.ro/en/produs/pokemon-tcg-30th-celebration-figure-collection-mew": {
+   "name": "Pokemon TCG: 30th Celebration - Figure Collection Mew 249.99 lei",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -700,6 +700,18 @@
   }
  },
  "Red Goblin": {
+  "https://redgoblin.ro/products/pokemon-tcg-ultra-pro-12-pocket-zippered-pro-binder-elite-series-pikachu": {
+   "name": "Pokemon TCG - Ultra Pro - 12-Pocket Zippered PRO Binder - Elite Series Pikachu",
+   "price": "229.00 lei",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://redgoblin.ro/products/pokemon-tcg-ultra-pro-9-pocket-pro-binder-lillie-and-clefairy": {
+   "name": "Pokemon TCG - Ultra Pro 9-Pocket PRO Binder - Lillie and Clefairy",
+   "price": "129.00 lei",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://redgoblin.ro/products/suport-pahare-ceramica-pokemon-gengar": {
    "name": "Suport Pahare Ceramica Pokemon - Gengar",
    "price": "39.00 lei",
@@ -859,7 +871,7 @@
   "https://redgoblin.ro/products/set-2-mini-figurine-pokemon-battle-ready-espurr-piplup": {
    "name": "Set 2 Mini Figurine Pokemon Battle Ready - Espurr + Piplup",
    "price": "53.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/set-2-mini-figurine-pokemon-battle-ready-pikachu-drifloon": {
@@ -1603,7 +1615,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-phantasmal-flames-booster-pack": {
    "name": "Pokemon TCG - Phantasmal Flames Booster Pack",
    "price": "32.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-phantasmal-flames-3-pack-blister-weavile": {
@@ -1867,7 +1879,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-sv-destined-rivals-booster-pack": {
    "name": "Pokemon TCG - SV Destined Rivals - Booster Pack",
    "price": "32.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-scarlet-violet-10-5-white-flare-binder-collection-reshiram": {
@@ -1960,8 +1972,8 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://redgoblin.ro/products/pokemon-tcg-ultra-pro-pikachu-9-pocket-pro-binder": {
-   "name": "Pokemon TCG - Ultra Pro - Pikachu 9-Pocket PRO Binder",
+  "https://redgoblin.ro/products/pokemon-tcg-ultra-pro-9-pocket-pro-binder-pikachu": {
+   "name": "Pokemon TCG - Ultra Pro 9-Pocket PRO Binder - Pikachu",
    "price": "123.00 lei",
    "in_stock": false,
    "preorder": false
@@ -3903,12 +3915,6 @@
    "price": "53.00 lei",
    "in_stock": true,
    "preorder": false
-  },
-  "https://redgoblin.ro/products/cana-pokemon-320-ml-pikachu-rest": {
-   "name": "Cana Pokemon - 320 ml - Pikachu Rest",
-   "price": "49.00 lei",
-   "in_stock": false,
-   "preorder": false
   }
  },
  "TCG Arena": {
@@ -5020,12 +5026,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/phantasmal-flames/pachet-carti-pokemon-tcg-mega-evolution-phantasmal-flames-booster-pack-1-pachet-booster": {
-   "name": "Pachet Carti Pokémon TCG Mega Evolution Phantasmal Flames Booster Pack - 1 Pachet Booster",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/phantasmal-flames/pokemon-tcg-colectia-pokemon-day-2026-30th-anniversary": {
    "name": "Pokemon TCG: Colecția Pokemon Day 2026 (30th Anniversary)",
    "price": "?",
@@ -5092,6 +5092,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-white-flare-pachet-booster": {
+   "name": "Pokémon TCG: Scarlet & Violet—White Flare Pachet Booster 🔥",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/chaos-rising/pokemon-tcg-mega-evolution-chaos-rising-booster-bundle": {
    "name": "Pokémon TCG: Mega Evolution-Chaos Rising Booster Bundle",
    "price": "?",
@@ -5106,6 +5112,12 @@
   },
   "https://pokemania.ro/paradox-rift/pachet-carti-pokemon-tcg-scarlet-violet-4-paradox-rift-en-booster-pack-1-pachet-booster": {
    "name": "Pachet Carti Pokémon TCG Scarlet & Violet 4 Paradox Rift EN Booster Pack - 1 Pachet Booster",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-black-bolt-pachet-booster": {
+   "name": "Pokémon TCG: Scarlet & Violet—Black Bolt Pachet Booster ⚡",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5290,12 +5302,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/mega-evolution-me01-jp/pokemon-tcg-mega-gengar-ex-starter-set-mbg-japonez": {
-   "name": "Pokémon TCG: Mega Gengar EX Starter Set (MBG) (Japonez)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5340,6 +5346,12 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/mega-evolution-me01-jp/pokemon-tcg-mega-gengar-ex-starter-set-mbg-japonez": {
+   "name": "Pokémon TCG: Mega Gengar EX Starter Set (MBG) (Japonez)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5698,6 +5710,12 @@
    "in_stock": false,
    "preorder": false
   },
+  "https://pokemania.ro/phantasmal-flames/pachet-carti-pokemon-tcg-mega-evolution-phantasmal-flames-booster-pack-1-pachet-booster": {
+   "name": "Pachet Carti Pokémon TCG Mega Evolution Phantasmal Flames Booster Pack - 1 Pachet Booster",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
   "https://pokemania.ro/arena-of-heat-wave-sv9a-ho-oh-kr/pachet-pokemon-tcg-scarlet-violet-arena-of-heat-wave-ho-oh-sv9a-booster-pack-coreeana": {
    "name": "Pachet Pokémon TCG: Scarlet & Violet - Arena of Heat Wave Ho-Oh SV9A Booster Pack (Coreeană)",
    "price": "?",
@@ -5856,18 +5874,6 @@
   },
   "https://pokemania.ro/surging-sparks/cutie-pokemon-tcg-scarlet-violet-8-surging-sparks-booster-display-box-36-packs": {
    "name": "Cutie Pokémon TCG: Scarlet & Violet 8 Surging Sparks Booster Display Box (36 Packs)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-white-flare-pachet-booster": {
-   "name": "Pokémon TCG: Scarlet & Violet—White Flare Pachet Booster 🔥",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-black-bolt-pachet-booster": {
-   "name": "Pokémon TCG: Scarlet & Violet—Black Bolt Pachet Booster ⚡",
    "price": "?",
    "in_stock": false,
    "preorder": false
