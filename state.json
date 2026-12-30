@@ -240,12 +240,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://secretcards.ro/en/products/tag-team-generations-premium-collection-box-1399": {
-   "name": "TAG TEAM Generations Premium Collection Box",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://secretcards.ro/en/products/disney-lorcana-tcg-attack-of-the-vine-illumineers-trove-2796": {
    "name": "🔥 Pre-order",
    "price": "?",
@@ -356,6 +350,12 @@
   },
   "https://secretcards.ro/en/products/pokemon-card-151-booster-box-1340": {
    "name": "Pokémon Card 151 Booster Box",
+   "price": "?",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://secretcards.ro/en/products/raging-surf-booster-box-1339": {
+   "name": "Raging Surf Booster Box",
    "price": "?",
    "in_stock": false,
    "preorder": false
@@ -1171,7 +1171,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-first-partner-illustration-collection-series-2": {
    "name": "Pokemon TCG - First Partner Illustration Collection - Series 2",
    "price": "139.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-me05-pitch-black-elite-trainer-box": {
@@ -2365,7 +2365,7 @@
   "https://redgoblin.ro/products/set-mic-dejun-pokemon-cana-bol-pikachu-kanto-starters": {
    "name": "Set Mic Dejun Pokemon Cana + Bol - Pikachu & Kanto Starters",
    "price": "123.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-sv09-journey-together-3-blister-booster-scrafty": {
@@ -5224,6 +5224,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-checklane-blister-spritzee": {
+   "name": "Pokémon TCG: Mega Evolution - Delta Reign Checklane Blister (Spritzee)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/unova-white-flare-black-bolt/cutie-booster-display-box-pokemon-tcg-black-bolt-zekrom-jp-sv11b-japoneza-20-pachete": {
    "name": "Cutie Booster Display Box Pokémon TCG Black Bolt - Zekrom JP (SV11B Japoneză) - 20 Pachete",
    "price": "?",
@@ -5296,12 +5302,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
-   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5346,6 +5346,12 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/sword-shield/pokemon-tcg-sword-shield-base-set-1-booster-pack-english-2020": {
+   "name": "Pokémon TCG: Sword & Shield Base Set - 1 Booster Pack (English, 2020)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5500,6 +5506,30 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-3-pack-blister-wimpod-promo": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists 3-Pack Blister (Wimpod Promo)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-6-packs": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists Booster Bundle (6 Packs)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-etb": {
+   "name": "Pokémon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (ETB)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-booster-display-box-36-packs": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists Booster Display Box (36 Packs)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/celebrations/pokemon-tcg-celebrations-collector-s-chest-fall-2021-25th-anniversary-sealed-collectible-tin": {
    "name": "Pokémon TCG: Celebrations Collector's Chest (Fall 2021) — 25th Anniversary Sealed Collectible Tin",
    "price": "?",
@@ -5512,14 +5542,20 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/xy-2/pokemon-tcg-kanto-power-collection-dragonite-ex-pidgeot-ex": {
-   "name": "Pokémon TCG: Kanto Power Collection — Dragonite-EX & Pidgeot-EX",
+  "https://pokemania.ro/expansiuni-pokemon-tcg/pokemon-tcg-cutia-de-aur-a-25-a-aniversare-sigilata-coreeana": {
+   "name": "Pokémon TCG: Cutia de aur a 25-a aniversare (sigilată Coreeana)",
    "price": "?",
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/expansiuni-pokemon-tcg/pokemon-tcg-cutia-de-aur-a-25-a-aniversare-sigilata-coreeana": {
-   "name": "Pokémon TCG: Cutia de aur a 25-a aniversare (sigilată Coreeana)",
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-booster-pack-10-cards": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists Booster Pack (10 Cards)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-sleeved-booster-pack-10-cards": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists Sleeved Booster Pack (10 Cards)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5667,42 +5703,6 @@
    "price": "?",
    "in_stock": false,
    "preorder": false
-  },
-  "https://pokemania.ro/destined-rivals/cutie-display-booster-pokemon-tcg-destined-rivals-team-rocket-scarlet-violet-sv10-36-de-pachete": {
-   "name": "Cutie Display Booster Pokémon TCG Destined Rivals (Team Rocket) - Scarlet & Violet sv10 (36 de Pachete)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/trick-or-trade-2024/pokemon-tcg-trick-or-trade-2024-mini-booster-pack-3-carti-gengar-pikachu": {
-   "name": "Pokémon TCG: Trick or Trade 2024 Mini Booster Pack (3 cărți - Gengar & Pikachu)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/destined-rivals/pachet-booster-carti-pokemon-tcg-destined-rivals-team-rocket-scarlet-violet-sv10-engleza": {
-   "name": "Pachet Booster Carti Pokémon TCG Destined Rivals (Team Rocket) - Scarlet & Violet sv10 (Engleză)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/30th-celebration-2/pokemon-tcg-30th-celebration-booster-bundle": {
-   "name": "Pokemon TCG: 30th Celebration Booster Bundle",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/munikis-zero-jp/pokemon-tcg-mega-evolution-munikis-zero-jp-ma3-japoneza": {
-   "name": "Pokémon TCG: Mega Evolution - Munikis Zero (JP) MA3 (japoneză)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
-  },
-  "https://pokemania.ro/prismatic-evolutions/set-pokemon-tcg-prismatic-evolutions-booster-display-bundle-6-pack": {
-   "name": "Set Pokémon TCG Prismatic Evolutions Booster Display Bundle (6 Pack)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
   }
  },
  "Pokemania Precomenzi": {
@@ -5760,10 +5760,58 @@
    "in_stock": true,
    "preorder": true
   },
+  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-white-flare-pachet-booster": {
+   "name": "Pokémon TCG: Scarlet & Violet—White Flare Pachet Booster 🔥",
+   "price": "?",
+   "in_stock": true,
+   "preorder": true
+  },
+  "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-scarlet-violet-black-bolt-pachet-booster": {
+   "name": "Pokémon TCG: Scarlet & Violet—Black Bolt Pachet Booster ⚡",
+   "price": "?",
+   "in_stock": true,
+   "preorder": true
+  },
   "https://pokemania.ro/unova-white-flare-black-bolt/pokemon-tcg-unova-heavy-hitters-premium-collection-black-bolt-white-flare-12-pachete-booster": {
    "name": "Pokémon TCG: Unova Heavy Hitters Premium Collection (Black Bolt & White Flare — 12 Pachete Booster)",
    "price": "?",
-   "in_stock": false,
+   "in_stock": true,
+   "preorder": true
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-3-pack-blister-wimpod-promo": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists 3-Pack Blister (Wimpod Promo)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": true
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle-6-packs": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists Booster Bundle (6 Packs)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": true
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-etb": {
+   "name": "Pokémon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (ETB)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": true
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-booster-display-box-36-packs": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists Booster Display Box (36 Packs)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": true
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-booster-pack-10-cards": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists Booster Pack (10 Cards)",
+   "price": "?",
+   "in_stock": true,
+   "preorder": true
+  },
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-sleeved-booster-pack-10-cards": {
+   "name": "Pokémon TCG: Mega Evolution—Flowing Fists Sleeved Booster Pack (10 Cards)",
+   "price": "?",
+   "in_stock": true,
    "preorder": true
   },
   "https://pokemania.ro/pokemon-tcg": {
