@@ -1171,7 +1171,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-first-partner-illustration-collection-series-2": {
    "name": "Pokemon TCG - First Partner Illustration Collection - Series 2",
    "price": "139.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/precomanda-pokemon-tcg-me05-pitch-black-elite-trainer-box": {
@@ -1564,12 +1564,6 @@
    "in_stock": false,
    "preorder": false
   },
-  "https://redgoblin.ro/products/pokemon-tcg-pokemon-day-2026-collection": {
-   "name": "Pokemon TCG - Pokemon Day 2026 Collection",
-   "price": "139.00 lei",
-   "in_stock": false,
-   "preorder": false
-  },
   "https://redgoblin.ro/products/set-4-figurine-funko-pop-games-pokemon-starters-emea": {
    "name": "Set 4 Figurine Funko Pop Games Pokemon - Starters (EMEA)",
    "price": "289.00 lei",
@@ -1879,7 +1873,7 @@
   "https://redgoblin.ro/products/pokemon-tcg-sv-destined-rivals-booster-pack": {
    "name": "Pokemon TCG - SV Destined Rivals - Booster Pack",
    "price": "32.00 lei",
-   "in_stock": true,
+   "in_stock": false,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-tcg-scarlet-violet-10-5-white-flare-binder-collection-reshiram": {
@@ -3235,7 +3229,7 @@
   "https://redgoblin.ro/products/mousepad-xxl-pokemon-pikachu": {
    "name": "Mousepad XXL Pokemon - Pikachu",
    "price": "123.00 lei",
-   "in_stock": false,
+   "in_stock": true,
    "preorder": false
   },
   "https://redgoblin.ro/products/pokemon-trading-card-game-stacking-tins-march": {
@@ -3906,6 +3900,12 @@
   },
   "https://redgoblin.ro/products/notebook-a5-pokemon-pikachu": {
    "name": "Notebook A5 Pokemon - Pikachu",
+   "price": "53.00 lei",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://redgoblin.ro/products/cana-pokemon-320ml-on-the-way-to-the-gifts": {
+   "name": "Cana Pokemon - 320ml - On The Way to The Gifts",
    "price": "53.00 lei",
    "in_stock": true,
    "preorder": false
@@ -5152,6 +5152,12 @@
    "in_stock": true,
    "preorder": false
   },
+  "https://pokemania.ro/delta-reign/pokemon-tcg-mega-evolution-delta-reign-sleeved-booster-pack": {
+   "name": "Pokémon TCG: Mega Evolution - Delta Reign Sleeved Booster Pack",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
   "https://pokemania.ro/storm-emeralda/pokemon-tcg-mega-storm-emeralda-booster-pack-m6-japanese": {
    "name": "Pokémon TCG: MEGA - Storm Emeralda Booster Pack (M6) (Japanese)",
    "price": "?",
@@ -5290,12 +5296,6 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-6-editie-japoneza": {
-   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 6 (Ediție japoneză)",
-   "price": "?",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://pokemania.ro/pokemon-tcg": {
    "name": "Pokémon TCG",
    "price": "?",
@@ -5340,6 +5340,12 @@
   },
   "https://pokemania.ro/blog/stiri-pokemon": {
    "name": "Știri Pokémon: Fii la curent cu tot ce mișcă în lumea Pokémon!",
+   "price": "?",
+   "in_stock": true,
+   "preorder": false
+  },
+  "https://pokemania.ro/promo-packs/pokemon-tcg-gym-promo-pack-scarlet-violet-vol-6-editie-japoneza": {
+   "name": "Pokémon TCG: Gym Promo Pack Scarlet & Violet Vol. 6 (Ediție japoneză)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5434,14 +5440,14 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/boxed-sets/pokemon-tcg-special-box-pokemon-center-fukuoka-japoneza": {
-   "name": "Pokémon TCG Special Box Pokémon Center Fukuoka (japoneză)",
+  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-etb": {
+   "name": "Pokémon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (ETB)",
    "price": "?",
    "in_stock": true,
    "preorder": false
   },
-  "https://pokemania.ro/flowing-fists/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box-etb": {
-   "name": "Pokémon TCG: Mega Evolution - Flowing Fists Elite Trainer Box (ETB)",
+  "https://pokemania.ro/boxed-sets/pokemon-tcg-special-box-pokemon-center-fukuoka-japoneza": {
+   "name": "Pokémon TCG Special Box Pokémon Center Fukuoka (japoneză)",
    "price": "?",
    "in_stock": true,
    "preorder": false
@@ -5691,12 +5697,6 @@
    "price": "?",
    "in_stock": false,
    "preorder": false
-  },
-  "https://pokemania.ro/journey-together/pachet-carti-pokemon-tcg-journey-together-booster-pack-scarlet-violet-9-10-carti": {
-   "name": "Pachet Carti Pokémon TCG Journey Together Booster Pack - Scarlet & Violet 9 (10 Carti)",
-   "price": "?",
-   "in_stock": false,
-   "preorder": false
   }
  },
  "Pokemania Precomenzi": {
@@ -5912,21 +5912,9 @@
    "in_stock": true,
    "preorder": false
   },
-  "https://www.tcg-shop.ro/products/pokemon-pitch-black-elite-trainer-box": {
-   "name": "Pokemon Pitch Black Elite Trainer Box",
-   "price": "299 RON",
-   "in_stock": true,
-   "preorder": false
-  },
   "https://www.tcg-shop.ro/products/pokemon-collect-151-hope-coin-set-s-editie-chinezeasca": {
    "name": "Pokemon Collect 151 Hope Coin Set S - Editie Chinezeasca",
    "price": "115 RON",
-   "in_stock": true,
-   "preorder": false
-  },
-  "https://www.tcg-shop.ro/products/pokemon-mega-evolution-chaos-rising-elite-trainer-box": {
-   "name": "Pokémon Mega Evolution - Chaos Rising Elite Trainer Box",
-   "price": "299 RON",
    "in_stock": true,
    "preorder": false
   },
@@ -5981,6 +5969,18 @@
   "https://www.tcg-shop.ro/products/pokemon-mega-evolution-phantasmal-flames-3-pack-blister": {
    "name": "Pokémon Mega Evolution - Phantasmal Flames 3-Pack Blister",
    "price": "110 RON",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-nihil-zero-m3-booster-box-editie-japoneza": {
+   "name": "Pokemon Nihil Zero M3 Booster Box - Editie Japoneza",
+   "price": "365 RON",
+   "in_stock": false,
+   "preorder": false
+  },
+  "https://www.tcg-shop.ro/products/pokemon-mega-brave-m1l-booster-box-editie-japoneza": {
+   "name": "Pokemon Mega Brave M1L Booster Box - Editie Japoneza",
+   "price": "399 RON",
    "in_stock": false,
    "preorder": false
   },
